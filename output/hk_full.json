@@ -17153,13 +17153,13 @@
     "01000540139F6000",
     "Speed Limit",
     "2021-02-18",
-    "Japanese, Korean, Italian, Simplified Chinese, English, Portuguese, Traditional Chinese, French, Russian, German, Spanish"
+    "Japanese, English, Portuguese, Spanish, French, German, Italian, Russian, Korean, Simplified Chinese, Traditional Chinese"
   ],
   "70010000036968": [
     "0100298013CC0000",
     "RASPBERRY MASH",
     "2021-02-18",
-    "Japanese, Korean, Simplified Chinese, English, Traditional Chinese"
+    "Japanese, English, Korean, Simplified Chinese, Traditional Chinese"
   ],
   "70010000037865": [
     "0100D5B0140D2000",
@@ -127189,6 +127189,12 @@
     "2026-11-30",
     "English, Japanese, Simplified Chinese, Traditional Chinese"
   ],
+  "70010000138705": [
+    "010062302A706000",
+    "Subway: 0% Escape",
+    "2026-11-30",
+    "English, Japanese"
+  ],
   "70010000100025": [
     "04001900240D4000",
     "Hela：魔鼠無敵",
@@ -127367,7 +127373,17 @@
     "010052002750A000",
     "Winx Club - Moonlight Quest",
     "2026-12-03",
-    "Dutch, English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
+    "Dutch, English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese",
+    {
+      "dlcs": [
+        [
+          "70050000083864",
+          "暂无",
+          "布魯姆 Cardix 變身造型",
+          "2026-11-30"
+        ]
+      ]
+    }
   ],
   "70010000137028": [
     "010063C02A1F8000",
@@ -127850,5 +127866,11 @@
     "FINAL FANTASY VII REVELATION",
     "2027-04-08",
     "Traditional Chinese, Korean, Simplified Chinese"
+  ],
+  "70010000141500": [
+    "0400A8002ADC2000",
+    "我想成為影之強者！Phantom Echoes",
+    "2027-05-13",
+    "English, French, German, Italian, Japanese, Portuguese, Simplified Chinese, Spanish, Traditional Chinese"
   ]
 }
