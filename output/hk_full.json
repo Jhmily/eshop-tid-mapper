@@ -17159,7 +17159,7 @@
     "0100298013CC0000",
     "RASPBERRY MASH",
     "2021-02-18",
-    "Japanese, English, Korean, Simplified Chinese, Traditional Chinese"
+    "Japanese, Korean, Simplified Chinese, English, Traditional Chinese"
   ],
   "70010000037865": [
     "0100D5B0140D2000",
@@ -29455,7 +29455,7 @@
     "0100FFE015E92000",
     "PUI PUI 天竺鼠車車 一起來！天竺鼠車車派對！",
     "2021-12-16",
-    "Traditional Chinese, Simplified Chinese, Korean",
+    "Korean, Simplified Chinese, Traditional Chinese",
     {
       "dlcs": [
         [
@@ -127187,7 +127187,17 @@
     "01003320244DC000",
     "像素英雄大混戰 Plus",
     "2026-11-30",
-    "English, Japanese, Simplified Chinese, Traditional Chinese"
+    "English, Japanese, Simplified Chinese, Traditional Chinese",
+    {
+      "dlcs": [
+        [
+          "70050000083874",
+          "暂无",
+          "輔助內容「兵種自動解鎖」",
+          "2026-11-30"
+        ]
+      ]
+    }
   ],
   "70010000138705": [
     "010062302A706000",
