@@ -39911,6 +39911,12 @@
           "暂无",
           "重音蒂特Pack Vol. 2",
           "2026-11-05"
+        ],
+        [
+          "70050000084963",
+          "暂无",
+          "2020年代流行音樂Pack Vol. 3",
+          "2026-12-03"
         ]
       ]
     }
@@ -66355,6 +66361,12 @@
           "0100C3A01E527003",
           "WWII AIRPLANE FIGHT – Battle War Squad: B25 Bomber",
           "2025-10-23"
+        ],
+        [
+          "70050000085549",
+          "暂无",
+          "WWII AIRPLANE FIGHT - Battle War Squad: Flight Fortune",
+          "2026-12-03"
         ]
       ]
     }
@@ -73851,6 +73863,12 @@
           "暂无",
           "MFC - Midnight Fight Club: Fighter Arrival",
           "2026-09-24"
+        ],
+        [
+          "70050000085578",
+          "暂无",
+          "MFC - Midnight Fight Club: Arena Capital",
+          "2026-12-03"
         ]
       ]
     }
@@ -88035,6 +88053,12 @@
           "暂无",
           "《怪物列車 2：軌道鍛造者的命運》DLC",
           "2026-02-11"
+        ],
+        [
+          "70050000084996",
+          "暂无",
+          "《怪物列車2：受罰者》DLC",
+          "2026-12-03"
         ]
       ]
     }
@@ -92125,6 +92149,12 @@
           "暂无",
           "FISHING SIMULATOR 2025: Big Catch",
           "2026-06-18"
+        ],
+        [
+          "70050000085469",
+          "暂无",
+          "FISHING SIMULATOR 2025: Quest Boost",
+          "2026-12-03"
         ]
       ]
     }
@@ -101923,6 +101953,12 @@
           "暂无",
           "Scandinavian Cottage Survival Simulator: Bonus Funds",
           "2026-04-30"
+        ],
+        [
+          "70050000085881",
+          "暂无",
+          "Scandinavian Cottage Survival Simulator: Fishing & Tools",
+          "2026-12-03"
         ]
       ]
     }
@@ -101973,6 +102009,12 @@
           "暂无",
           "POLICE OFFICERS SIMULATOR: Patrol Style",
           "2026-08-27"
+        ],
+        [
+          "70050000085667",
+          "暂无",
+          "POLICE OFFICERS SIMULATOR: Officer Makeover",
+          "2026-12-03"
         ]
       ]
     }
@@ -103469,6 +103511,12 @@
           "暂无",
           "POLICE BORDER CONTRABAND PATROL SIMULATOR: Officer Rush",
           "2026-10-29"
+        ],
+        [
+          "70050000085426",
+          "暂无",
+          "POLICE BORDER CONTRABAND PATROL SIMULATOR: Border Makeover",
+          "2026-12-03"
         ]
       ]
     }
@@ -105305,6 +105353,12 @@
           "暂无",
           "SHIP SIMULATOR OCEAN FISHING: Sea Fortune",
           "2026-10-29"
+        ],
+        [
+          "70050000085682",
+          "暂无",
+          "SHIP SIMULATOR OCEAN FISHING: Ocean Fleet",
+          "2026-12-03"
         ]
       ]
     }
@@ -105617,7 +105671,17 @@
     "010047C025CAC000",
     "FALL BUDDIES",
     "2026-01-29",
-    "English"
+    "English",
+    {
+      "dlcs": [
+        [
+          "70050000085265",
+          "暂无",
+          "FALL BUDDIES – Luck Skin Pack",
+          "2026-12-03"
+        ]
+      ]
+    }
   ],
   "70010000110256": [
     "01007B3025D92000",
@@ -106865,7 +106929,17 @@
     "01006CF026422000",
     "Bartender Simulator 2026",
     "2026-02-12",
-    "English"
+    "English",
+    {
+      "dlcs": [
+        [
+          "70050000085237",
+          "暂无",
+          "Bartender Simulator: Full Bar Access",
+          "2026-12-03"
+        ]
+      ]
+    }
   ],
   "70010000113760": [
     "01008770265A6000",
@@ -107457,6 +107531,12 @@
           "暂无",
           "Tropical Island Pack",
           "2026-04-03"
+        ],
+        [
+          "70050000085842",
+          "暂无",
+          "Snowy Village Pack",
+          "2026-12-10"
         ]
       ]
     }
@@ -108369,6 +108449,12 @@
           "暂无",
           "Police Chase Simulator: Highway Racers Pursuit – New Patrol",
           "2026-10-22"
+        ],
+        [
+          "70050000085281",
+          "暂无",
+          "Police Chase Simulator: Highway Racers Pursuit – Highway Tunes",
+          "2026-12-03"
         ]
       ]
     }
@@ -112003,7 +112089,17 @@
     "0100C2502759C000",
     "Island Survive Simulator - Craft, Build, Grow",
     "2026-05-07",
-    "English"
+    "English",
+    {
+      "dlcs": [
+        [
+          "70050000085980",
+          "暂无",
+          "Island Survive Simulator - Craft, Build, Grow: Adventure Starter Kit",
+          "2026-12-03"
+        ]
+      ]
+    }
   ],
   "70010000120003": [
     "0100918027614000",
@@ -112165,6 +112261,12 @@
           "0100F98027265005",
           "No Skill Cost - Akuma Rise",
           "2026-05-08"
+        ],
+        [
+          "70050000085949",
+          "暂无",
+          "Akuma Rise - Nintendo Switch 2 Edition升級通行證",
+          "2026-12-03"
         ]
       ]
     }
@@ -112711,6 +112813,12 @@
           "暂无",
           "House Cleaning Simulator - Chapter Expansion Pack",
           "2026-11-12"
+        ],
+        [
+          "70050000085974",
+          "暂无",
+          "House Cleaning Simulator - Cleaning Adventures Vol. 2",
+          "2026-12-03"
         ]
       ]
     }
@@ -116047,6 +116155,18 @@
           "暂无",
           "碧藍幻想Relink 無盡黃昏 武器上限解放道具禮包3",
           "2026-07-09"
+        ],
+        [
+          "70050000071601",
+          "暂无",
+          "碧藍幻想Relink 無盡黃昏 角色造型「娜魯梅亞」",
+          "2026-12-03"
+        ],
+        [
+          "70050000081766",
+          "暂无",
+          "碧藍幻想Relink 無盡黃昏 角色造型「席耶提」",
+          "2026-12-03"
         ]
       ]
     }
@@ -127211,6 +127331,12 @@
     "2026-12-01",
     "English, French, German, Italian, Korean, Portuguese, Simplified Chinese, Spanish, Traditional Chinese"
   ],
+  "70010000118379": [
+    "04009A00272C0000",
+    "FARAWAY TRAIN 盡界的列車",
+    "2026-12-02",
+    "English, French, German, Italian, Japanese, Korean, Portuguese, Simplified Chinese, Spanish, Traditional Chinese"
+  ],
   "70010000131818": [
     "010022B0285C0000",
     "拍點劇場 - STEP THEATER",
@@ -127233,7 +127359,17 @@
     "01005C1023928000",
     "電兔拉比！(Fall Up)",
     "2026-12-03",
-    "English, Japanese, Simplified Chinese, Traditional Chinese"
+    "English, Japanese, Simplified Chinese, Traditional Chinese",
+    {
+      "dlcs": [
+        [
+          "70050000085925",
+          "暂无",
+          "電兔拉比！(Fall Up) – Nintendo Switch 2 Edition升級通行證",
+          "2026-12-03"
+        ]
+      ]
+    }
   ],
   "70010000111170": [
     "04006A4025F9A000",
@@ -127451,7 +127587,35 @@
     "0100B7602A566000",
     "Little Genius: Spot the Difference",
     "2026-12-03",
-    "English, French, German, Italian, Japanese, Korean, Portuguese, Spanish, Traditional Chinese"
+    "English, French, German, Italian, Japanese, Korean, Portuguese, Spanish, Traditional Chinese",
+    {
+      "dlcs": [
+        [
+          "70050000084599",
+          "暂无",
+          "Little Genius: Spot the Difference Expansion Pack #1",
+          "2026-12-03"
+        ],
+        [
+          "70050000084600",
+          "暂无",
+          "Little Genius: Spot the Difference Expansion Pack #2",
+          "2026-12-03"
+        ],
+        [
+          "70050000084601",
+          "暂无",
+          "Little Genius: Spot the Difference Expansion Pack #3",
+          "2026-12-03"
+        ],
+        [
+          "70050000084602",
+          "暂无",
+          "Little Genius: Spot the Difference Expansion Pack #4",
+          "2026-12-03"
+        ]
+      ]
+    }
   ],
   "70010000139320": [
     "01006D502A8DE000",
@@ -127537,6 +127701,12 @@
     "2026-12-09",
     "English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
   ],
+  "70010000135639": [
+    "0100A04022AEE000",
+    "Guidus Zero",
+    "2026-12-09",
+    "English, French, German, Japanese, Korean, Russian, Simplified Chinese, Spanish, Traditional Chinese"
+  ],
   "70010000136811": [
     "01007E301AA90000",
     "雷頓教授與蒸氣新世界",
@@ -127548,6 +127718,12 @@
     "雷頓教授與蒸氣新世界",
     "2026-12-09",
     "English, French, German, Italian, Japanese, Korean, Simplified Chinese, Spanish, Traditional Chinese"
+  ],
+  "70010000139315": [
+    "040001102A89E000",
+    "帕利亞 (Palia)",
+    "2026-12-09",
+    "English, French, German, Italian, Japanese, Korean, Portuguese, Simplified Chinese, Spanish, Traditional Chinese"
   ],
   "70010000116299": [
     "01004B9026D16000",
