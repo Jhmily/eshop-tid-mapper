@@ -72401,7 +72401,17 @@
     "0100A4B01F740000",
     "Minami Lane 南之町",
     "2024-08-08",
-    "English, French, German, Japanese, Portuguese, Simplified Chinese, Spanish, Traditional Chinese"
+    "English, French, German, Japanese, Portuguese, Simplified Chinese, Spanish, Traditional Chinese",
+    {
+      "dlcs": [
+        [
+          "70050000083781",
+          "暂无",
+          "Minami Lane 南之町 Nintendo Switch 2 Edition升級通行證",
+          "2026-12-06"
+        ]
+      ]
+    }
   ],
   "70010000085575": [
     "010020400BDD2000",
@@ -93899,7 +93909,17 @@
     "0100F7A023F14000",
     "Tiny Bookshop",
     "2025-08-07",
-    "English"
+    "English",
+    {
+      "dlcs": [
+        [
+          "70050000082366",
+          "暂无",
+          "藝文與手作",
+          "2026-12-06"
+        ]
+      ]
+    }
   ],
   "70010000099602": [
     "010008F023F66000",
@@ -118765,6 +118785,18 @@
           "暂无",
           "《星砂島》「閃耀之星」服裝套裝",
           "2026-09-03"
+        ],
+        [
+          "70050000082266",
+          "暂无",
+          "星砂島 見習廚神DLC",
+          "2026-12-05"
+        ],
+        [
+          "70050000082273",
+          "暂无",
+          "星砂島 巧針趣線DLC",
+          "2026-12-05"
         ]
       ]
     }
