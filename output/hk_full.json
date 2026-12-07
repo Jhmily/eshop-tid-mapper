@@ -17991,7 +17991,7 @@
     "0100CFF010202000",
     "Wild Park Manager",
     "2021-03-25",
-    "Japanese, Korean, Simplified Chinese, English, Traditional Chinese"
+    "Japanese, English, Korean, Simplified Chinese, Traditional Chinese"
   ],
   "70010000035804": [
     "0100060013786000",
@@ -129038,6 +129038,12 @@
         ]
       ]
     }
+  ],
+  "70010000131073": [
+    "0400C0E029208000",
+    "掘地求財：土給得",
+    "2026-12-04",
+    "English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
   ],
   "70010000143132": [
     "04006BE02B260000",
