@@ -5991,7 +5991,7 @@
     "0100CFF010202000",
     "Wild Park Manager",
     "2021-03-25",
-    "Japanese, English, Korean, Simplified Chinese, Traditional Chinese"
+    "Japanese, Korean, Simplified Chinese, English, Traditional Chinese"
   ],
   "70010000035804": [
     "0100060013786000",
@@ -8385,7 +8385,7 @@
     "0100540013468000",
     "Secret Neighbor",
     "2021-08-27",
-    "Japanese, Korean, Italian, Simplified Chinese, English, Portuguese, Traditional Chinese, French, Russian, German, Spanish"
+    "Japanese, English, Portuguese, Spanish, French, German, Italian, Russian, Korean, Simplified Chinese, Traditional Chinese"
   ],
   "70010000038451": [
     "01005BA0143BE000",
@@ -15987,7 +15987,7 @@
     "0100F8600E21E000",
     "《鬥陣特攻®》",
     "2022-10-05",
-    "Portuguese, Spanish, German, Korean, English, Japanese, French, Italian, Russian"
+    "English, Japanese, Korean, Italian, Spanish, Russian, Portuguese, French, German"
   ],
   "70010000022222": [
     "0100A2100F036000",
@@ -66766,6 +66766,18 @@
     "Armatus",
     "2027-01-08",
     "English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
+  ],
+  "70010000099562": [
+    "0100A9C023F3A000",
+    "超級槍彈辯駁２×２",
+    "2027-01-14",
+    "Japanese, Simplified Chinese, Traditional Chinese"
+  ],
+  "70010000104546": [
+    "0400F3702505E000",
+    "超級槍彈辯駁２×２",
+    "2027-01-14",
+    "Japanese, Simplified Chinese, Traditional Chinese"
   ],
   "70010000122271": [
     "0100DEA027B76000",

@@ -17991,7 +17991,7 @@
     "0100CFF010202000",
     "Wild Park Manager",
     "2021-03-25",
-    "Japanese, English, Korean, Simplified Chinese, Traditional Chinese"
+    "Japanese, Korean, Simplified Chinese, English, Traditional Chinese"
   ],
   "70010000035804": [
     "0100060013786000",
@@ -24441,7 +24441,7 @@
     "0100540013468000",
     "Secret Neighbor",
     "2021-08-27",
-    "Japanese, Korean, Italian, Simplified Chinese, English, Portuguese, Traditional Chinese, French, Russian, German, Spanish"
+    "Japanese, English, Portuguese, Spanish, French, German, Italian, Russian, Korean, Simplified Chinese, Traditional Chinese"
   ],
   "70010000038451": [
     "01005BA0143BE000",
@@ -40365,7 +40365,7 @@
     "0100F8600E21E000",
     "《鬥陣特攻®》",
     "2022-10-05",
-    "Portuguese, Spanish, German, Korean, English, Japanese, French, Italian, Russian",
+    "English, Japanese, Korean, Italian, Spanish, Russian, Portuguese, French, German",
     {
       "dlcs": [
         [
@@ -58517,6 +58517,12 @@
           "01006CE01CBFD002",
           "The GhostX : Sniper Simulator - New Gun Pack",
           "2025-05-01"
+        ],
+        [
+          "70050000086059",
+          "暂无",
+          "The GhostX : Sniper Simulator - Money Boost",
+          "2026-12-10"
         ]
       ]
     }
@@ -65531,6 +65537,18 @@
           "0100FBE01E77B005",
           "Buggy Off-Road Racing Custom Cruisers #5",
           "2025-08-14"
+        ],
+        [
+          "70050000086086",
+          "暂无",
+          "Buggy Off-Road Racing Custom Cruisers #6",
+          "2026-12-10"
+        ],
+        [
+          "70050000086106",
+          "暂无",
+          "Buggy Off-Road Racing Custom Cruisers #7",
+          "2026-12-10"
         ]
       ]
     }
@@ -74129,6 +74147,12 @@
           "暂无",
           "追加樂曲包 第17彈",
           "2026-10-29"
+        ],
+        [
+          "70050000083831",
+          "暂无",
+          "追加樂曲包 第18彈",
+          "2026-12-10"
         ]
       ]
     }
@@ -82899,6 +82923,12 @@
           "暂无",
           "Ravenswatch - Kintarō",
           "2026-10-15"
+        ],
+        [
+          "70050000085676",
+          "暂无",
+          "Ravenswatch - Nintendo Switch 2 Edition升級通行證",
+          "2026-12-10"
         ]
       ]
     }
@@ -88163,6 +88193,12 @@
           "暂无",
           "Call of Glory - Critical Warfare: Elite Combat Weapon Pack",
           "2026-11-26"
+        ],
+        [
+          "70050000085992",
+          "暂无",
+          "Call of Glory - Critical Warfare: Tactical Assault Weapon Pack",
+          "2026-12-10"
         ]
       ]
     }
@@ -88897,7 +88933,17 @@
     "01003D2020ABA000",
     "Picross™ : Juufuutei Raden™'s Guide for Pixel Museum",
     "2025-06-05",
-    "English, Japanese"
+    "English, Japanese",
+    {
+      "dlcs": [
+        [
+          "70050000075283",
+          "暂无",
+          "Juufuutei Raden™'s Guide for Pixel Museum - Hakone Travelogue -",
+          "2026-12-10"
+        ]
+      ]
+    }
   ],
   "70010000089638": [
     "01004960212AA000",
@@ -90951,6 +90997,12 @@
           "暂无",
           "BMX CITY RUN: Bike Styles",
           "2026-04-09"
+        ],
+        [
+          "70050000086137",
+          "暂无",
+          "BMX CITY RUN: Stunt Rush",
+          "2026-12-10"
         ]
       ]
     }
@@ -104495,6 +104547,12 @@
           "0100778026331003",
           "Football Legends 2025 足球傳奇2025 Team Pack #3",
           "2026-01-22"
+        ],
+        [
+          "70050000086148",
+          "暂无",
+          "Football Legends 2025 Team Pack #4",
+          "2026-12-10"
         ]
       ]
     }
@@ -107541,6 +107599,12 @@
           "暂无",
           "Dinosaur Survival Simulator - Prehistoric RPG: Jurassic Style",
           "2026-08-27"
+        ],
+        [
+          "70050000086163",
+          "暂无",
+          "Dinosaur Survival Simulator - Prehistoric RPG: Primal World",
+          "2026-12-10"
         ]
       ]
     }
@@ -112183,7 +112247,17 @@
     "010010D027850000",
     "Gas Station Manager 2026",
     "2026-05-07",
-    "English"
+    "English",
+    {
+      "dlcs": [
+        [
+          "70050000086158",
+          "暂无",
+          "Gas Station Manager 2026 –  Golden Road",
+          "2026-12-10"
+        ]
+      ]
+    }
   ],
   "70010000121141": [
     "01002F1027898000",
@@ -112825,7 +112899,17 @@
     "0100D73027596000",
     "Drive Thru Fast Food Simulator",
     "2026-05-21",
-    "English"
+    "English",
+    {
+      "dlcs": [
+        [
+          "70050000086175",
+          "暂无",
+          "Drive Thru Fast Food Simulator: City Wheels",
+          "2026-12-10"
+        ]
+      ]
+    }
   ],
   "70010000119862": [
     "0400245021D2C000",
@@ -115199,6 +115283,12 @@
           "暂无",
           "Truck Simulator Driver 2026: Heavy Duty Pack",
           "2026-11-05"
+        ],
+        [
+          "70050000085998",
+          "暂无",
+          "Truck Simulator Driver 2026: Ultimate Cargo Pack",
+          "2026-12-10"
         ]
       ]
     }
@@ -117721,6 +117811,12 @@
           "暂无",
           "Titanic Survival Simulator: Survivor’s Edge",
           "2026-11-05"
+        ],
+        [
+          "70050000085987",
+          "暂无",
+          "Titanic Survival Simulator Survivor Boost",
+          "2026-12-10"
         ]
       ]
     }
@@ -121587,7 +121683,17 @@
     "0100141026FD6000",
     "TORO 2 (托羅2)",
     "2026-09-17",
-    "English, French, German, Italian, Portuguese, Simplified Chinese, Spanish, Traditional Chinese"
+    "English, French, German, Italian, Portuguese, Simplified Chinese, Spanish, Traditional Chinese",
+    {
+      "dlcs": [
+        [
+          "70050000085677",
+          "暂无",
+          "TORO 2: RECORTES DLC (公牛 2：閃避)",
+          "2026-12-10"
+        ]
+      ]
+    }
   ],
   "70010000118407": [
     "04009A60272CA000",
@@ -124785,6 +124891,12 @@
           "暂无",
           "自然主題包",
           "2026-10-22"
+        ],
+        [
+          "70050000084025",
+          "暂无",
+          "夢幻包",
+          "2026-12-10"
         ]
       ]
     }
@@ -127219,7 +127331,17 @@
     "0100CA1015DEC000",
     "Hadean Tactics",
     "2026-11-26",
-    "English, French, German, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
+    "English, French, German, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese",
+    {
+      "dlcs": [
+        [
+          "70050000082210",
+          "暂无",
+          "Hadean Tactics: Moonhunter DLC",
+          "2026-12-10"
+        ]
+      ]
+    }
   ],
   "70010000140206": [
     "01005B502AAC4000",
@@ -127327,7 +127449,17 @@
     "01001AF02B3DE000",
     "Joy Piano: Step by Step",
     "2026-11-26",
-    "English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
+    "English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese",
+    {
+      "dlcs": [
+        [
+          "70050000086226",
+          "暂无",
+          "Classics on Screen",
+          "2026-12-10"
+        ]
+      ]
+    }
   ],
   "70010000144116": [
     "0100529028FB2000",
@@ -129618,6 +129750,38 @@
     "Armatus",
     "2027-01-08",
     "English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
+  ],
+  "70010000099562": [
+    "0100A9C023F3A000",
+    "超級槍彈辯駁２×２",
+    "2027-01-14",
+    "Japanese, Simplified Chinese, Traditional Chinese",
+    {
+      "dlcs": [
+        [
+          "70050000084925",
+          "暂无",
+          "數位豪華版應用程式",
+          "2027-01-14"
+        ]
+      ]
+    }
+  ],
+  "70010000104546": [
+    "0400F3702505E000",
+    "超級槍彈辯駁２×２",
+    "2027-01-14",
+    "Japanese, Simplified Chinese, Traditional Chinese",
+    {
+      "dlcs": [
+        [
+          "70050000084926",
+          "暂无",
+          "數位豪華版應用程式",
+          "2027-01-14"
+        ]
+      ]
+    }
   ],
   "70010000122271": [
     "0100DEA027B76000",
