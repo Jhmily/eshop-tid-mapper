@@ -20155,7 +20155,7 @@
     "01008B901403C000",
     "莉迪＆蘇瑞的鍊金工房 ～不可思議繪畫的鍊金術士～ DX",
     "2021-04-22",
-    "Traditional Chinese, Simplified Chinese, Japanese"
+    "Japanese, Simplified Chinese, Traditional Chinese"
   ],
   "70010000038141": [
     "01004B100A1C4000",
@@ -20185,7 +20185,7 @@
     "010062C014050000",
     "狂暴之路",
     "2021-04-22",
-    "Italian, Simplified Chinese, English, Portuguese, Traditional Chinese, French, Russian, German, Spanish"
+    "English, Spanish, French, German, Italian, Portuguese, Russian, Simplified Chinese, Traditional Chinese"
   ],
   "70010000039862": [
     "0100ECF012414000",
@@ -20233,25 +20233,25 @@
     "01007D50140E4000",
     "The Skylia Prophecy",
     "2021-04-23",
-    "Japanese, Italian, English, Portuguese, French, German, Spanish"
+    "Japanese, English, Portuguese, Spanish, French, German, Italian"
   ],
   "70010000028301": [
     "0100F8C011300000",
     "夢現Re:Master",
     "2021-04-28",
-    "Japanese, Korean, Simplified Chinese, English, Traditional Chinese"
+    "Japanese, English, Korean, Simplified Chinese, Traditional Chinese"
   ],
   "70010000028304": [
     "010036A011302000",
     "夢現Re:After",
     "2021-04-28",
-    "Japanese, Korean, Simplified Chinese, English, Traditional Chinese"
+    "Japanese, English, Korean, Simplified Chinese, Traditional Chinese"
   ],
   "70010000037247": [
     "010028E013E0A000",
     "臺灣妖果：序章",
     "2021-04-28",
-    "Traditional Chinese, Japanese, Korean, English"
+    "Japanese, English, Korean, Chinese"
   ],
   "70010000038726": [
     "0100F400144C6000",
@@ -129771,6 +129771,24 @@
     "2026-12-10",
     "English, French, German, Italian, Japanese, Korean, Russian, Spanish, Traditional Chinese"
   ],
+  "70010000026217": [
+    "0100AD10102B2000",
+    "《生化奇兵：傳承版》(BioShock: Legacy Edition)",
+    "2026-12-11",
+    "English, French, German, Italian, Japanese, Korean, Simplified Chinese, Spanish, Traditional Chinese"
+  ],
+  "70010000026230": [
+    "01002620102C6000",
+    "《生化奇兵2：傳承版》(BioShock 2: Legacy Edition)",
+    "2026-12-11",
+    "English, French, German, Italian, Japanese, Korean, Simplified Chinese, Spanish, Traditional Chinese"
+  ],
+  "70010000026235": [
+    "0100D560102C8000",
+    "《生化奇兵：無限之城 傳承版》 (BioShock Infinite: Legacy Edition)",
+    "2026-12-11",
+    "English, French, German, Italian, Japanese, Korean, Simplified Chinese, Spanish, Traditional Chinese"
+  ],
   "70010000133632": [
     "0100065029936000",
     "Alphadia F",
@@ -130406,6 +130424,64 @@
     "FINAL FANTASY VII REVELATION",
     "2027-04-08",
     "Traditional Chinese, Korean, Simplified Chinese"
+  ],
+  "70010000114588": [
+    "04006E20267AA000",
+    "不義聯盟™ 3 / Injustice™ 3",
+    "2027-04-27",
+    "English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese",
+    {
+      "dlcs": [
+        [
+          "70050000084567",
+          "暂无",
+          "DLC 1",
+          "2027-04-22"
+        ],
+        [
+          "70050000084672",
+          "暂无",
+          "DLC 2",
+          "2027-04-22"
+        ],
+        [
+          "70050000084678",
+          "暂无",
+          "DLC 3",
+          "2027-04-22"
+        ],
+        [
+          "70050000084679",
+          "暂无",
+          "DLC 4",
+          "2027-04-22"
+        ],
+        [
+          "70050000084680",
+          "暂无",
+          "DLC 5",
+          "2027-04-22"
+        ],
+        [
+          "70050000084681",
+          "暂无",
+          "DLC 6",
+          "2027-04-22"
+        ],
+        [
+          "70050000084682",
+          "暂无",
+          "DLC 7",
+          "2027-04-22"
+        ],
+        [
+          "70050000084684",
+          "暂无",
+          "不義聯盟3：哈爾·喬丹高級造型 / INJ3: Hal Jordan Premiere Skin",
+          "2027-04-22"
+        ]
+      ]
+    }
   ],
   "70010000141500": [
     "0400A8002ADC2000",
