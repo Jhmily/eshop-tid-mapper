@@ -20257,7 +20257,7 @@
     "0100F400144C6000",
     "Arcade Archives THUNDER CROSS II",
     "2021-04-28",
-    "Japanese, Italian, English, French, German, Spanish"
+    "Japanese, English, Spanish, French, German, Italian"
   ],
   "70010000038909": [
     "01000C701456A000",
@@ -90733,6 +90733,12 @@
           "暂无",
           "糕點店",
           "2026-09-12"
+        ],
+        [
+          "70050000086234",
+          "暂无",
+          "蔬菜",
+          "2026-12-16"
         ]
       ]
     }
@@ -92705,6 +92711,12 @@
           "暂无",
           "薰衣草房間",
           "2026-10-20"
+        ],
+        [
+          "70050000086255",
+          "暂无",
+          "天藍色房間",
+          "2026-12-16"
         ]
       ]
     }
@@ -120417,6 +120429,24 @@
           "暂无",
           "鬼武者 Way of the Sword 鬼之佳人的服裝「陽之慧」",
           "2026-09-07"
+        ],
+        [
+          "70050000067737",
+          "暂无",
+          "鬼武者 Way of the Sword 宮本武藏的服裝「鬼之大鎧」",
+          "2026-12-15"
+        ],
+        [
+          "70050000067753",
+          "暂无",
+          "鬼武者 Way of the Sword 材料箱「供物·壹」",
+          "2026-12-15"
+        ],
+        [
+          "70050000067757",
+          "暂无",
+          "鬼武者 Way of the Sword 材料箱「能力強化·壹」",
+          "2026-12-15"
         ]
       ]
     }
@@ -129835,6 +129865,12 @@
     "2026-12-14",
     "English, French, German, Japanese, Korean, Russian, Simplified Chinese, Spanish, Traditional Chinese"
   ],
+  "70010000142555": [
+    "01007CE02B06E000",
+    "My Painted Room",
+    "2026-12-15",
+    "English, Japanese"
+  ],
   "70010000122181": [
     "0100441027B38000",
     "You're Nuts! — 螺絲掉了一地",
@@ -130278,6 +130314,12 @@
     "萬聖節倖存者",
     "2027-01-21",
     "English, French, German, Italian, Japanese, Korean, Portuguese, Simplified Chinese, Spanish, Traditional Chinese"
+  ],
+  "70010000134763": [
+    "0100BA4026488000",
+    "Everything is Crab (萬物皆可蟹)",
+    "2027-01-26",
+    "English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
   ],
   "70010000089039": [
     "0100E010210D0000",

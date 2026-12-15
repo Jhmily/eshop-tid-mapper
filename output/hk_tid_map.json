@@ -6495,7 +6495,7 @@
     "0100F400144C6000",
     "Arcade Archives THUNDER CROSS II",
     "2021-04-28",
-    "Japanese, Italian, English, French, German, Spanish"
+    "Japanese, English, Spanish, French, German, Italian"
   ],
   "70010000038909": [
     "01000C701456A000",
@@ -66815,6 +66815,12 @@
     "2026-12-14",
     "English, French, German, Japanese, Korean, Russian, Simplified Chinese, Spanish, Traditional Chinese"
   ],
+  "70010000142555": [
+    "01007CE02B06E000",
+    "My Painted Room",
+    "2026-12-15",
+    "English, Japanese"
+  ],
   "70010000122181": [
     "0100441027B38000",
     "You're Nuts! — 螺絲掉了一地",
@@ -67228,6 +67234,12 @@
     "萬聖節倖存者",
     "2027-01-21",
     "English, French, German, Italian, Japanese, Korean, Portuguese, Simplified Chinese, Spanish, Traditional Chinese"
+  ],
+  "70010000134763": [
+    "0100BA4026488000",
+    "Everything is Crab (萬物皆可蟹)",
+    "2027-01-26",
+    "English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
   ],
   "70010000089039": [
     "0100E010210D0000",
