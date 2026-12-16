@@ -20263,13 +20263,13 @@
     "01000C701456A000",
     "媽媽把我的遊戲機藏起來了2",
     "2021-04-28",
-    "Japanese, Italian, Simplified Chinese, English, Traditional Chinese, French, German, Spanish"
+    "Japanese, English, Spanish, French, German, Italian, Simplified Chinese, Traditional Chinese"
   ],
   "70010000040170": [
     "01002F600C684000",
     "Fight of Gods 眾神之鬪",
     "2021-04-28",
-    "Traditional Chinese, Simplified Chinese, Japanese, English"
+    "Japanese, English, Simplified Chinese, Traditional Chinese"
   ],
   "70010000018294": [
     "0100B6D00DA1C000",
@@ -130267,6 +130267,12 @@
     "2027-01-14",
     "English, Japanese, Simplified Chinese, Traditional Chinese"
   ],
+  "70010000134493": [
+    "010067B029B70000",
+    "小小港灣",
+    "2027-01-14",
+    "English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
+  ],
   "70010000136323": [
     "0100DDD029FF0000",
     "Spellwire",
@@ -130448,6 +130454,12 @@
     "Fantasy Boy",
     "2027-02-11",
     "English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
+  ],
+  "70010000120173": [
+    "0400A0A02767C000",
+    "《古墓奇兵：亞特蘭提斯遺跡》",
+    "2027-02-13",
+    "English, French, German, Italian, Japanese, Korean, Portuguese, Simplified Chinese, Spanish, Traditional Chinese"
   ],
   "70010000120384": [
     "0100F550276E0000",
