@@ -20275,13 +20275,13 @@
     "0100B6D00DA1C000",
     "Fly TOGETHER!",
     "2021-04-29",
-    "Japanese, Korean, Italian, English, Portuguese, Traditional Chinese, French, Russian, German, Spanish"
+    "Japanese, English, Portuguese, Spanish, French, German, Italian, Russian, Korean, Chinese"
   ],
   "70010000038436": [
     "010050101435A000",
     "R-Type Final 2",
     "2021-04-29",
-    "Japanese, Korean, Italian, Simplified Chinese, English, Traditional Chinese, French, German, Spanish",
+    "Japanese, English, Spanish, French, German, Italian, Korean, Simplified Chinese, Traditional Chinese",
     {
       "dlcs": [
         [
@@ -20363,19 +20363,19 @@
     "0100F4300BF2C000",
     "New 寶可夢隨樂拍",
     "2021-04-30",
-    "Spanish, English, German, Simplified Chinese, Italian, Traditional Chinese, Japanese, French, Korean"
+    "Japanese, English, Spanish, French, German, Italian, Korean, Simplified Chinese, Traditional Chinese"
   ],
   "70010000040990": [
     "01000A00135DC000",
     "堅果(NUTS)",
     "2021-04-30",
-    "Japanese, Korean, Italian, Dutch, Simplified Chinese, English, Portuguese, Traditional Chinese, French, Russian, German, Spanish"
+    "Japanese, English, Portuguese, Spanish, French, German, Italian, Dutch, Russian, Korean, Simplified Chinese, Traditional Chinese"
   ],
   "70010000041214": [
     "0100C67015076000",
     "守護者傳奇(Legend of Keepers)",
     "2021-04-30",
-    "Japanese, Korean, Italian, Simplified Chinese, English, Portuguese, Traditional Chinese, French, Russian, German, Spanish",
+    "Japanese, English, Portuguese, Spanish, French, German, Italian, Russian, Korean, Simplified Chinese, Traditional Chinese",
     {
       "dlcs": [
         [
@@ -20401,15 +20401,15 @@
   ],
   "70010000030508": [
     "0100134011E32000",
-    "Skate City ",
+    "Skate City",
     "2021-05-06",
-    "Japanese, Korean, Italian, Dutch, Simplified Chinese, English, Portuguese, Traditional Chinese, French, Russian, German, Spanish"
+    "Japanese, English, Spanish, French, Portuguese, German, Italian, Dutch, Russian, Korean, Simplified Chinese, Traditional Chinese"
   ],
   "70010000037031": [
     "0100C54013D04000",
     "星際萌熊",
     "2021-05-06",
-    "Japanese, Korean, Simplified Chinese, English, Traditional Chinese",
+    "Japanese, English, Korean, Simplified Chinese, Traditional Chinese",
     {
       "dlcs": [
         [
@@ -20431,13 +20431,13 @@
     "010068D0141F2000",
     "杜勒•格雷（Dull Grey)",
     "2021-05-06",
-    "Russian, Spanish, English"
+    "English, Spanish, Russian"
   ],
   "70010000039829": [
     "01005DD0149D0000",
     "Poker Pretty Girls Battle: Fantasy World Edition",
     "2021-05-06",
-    "Traditional Chinese, Simplified Chinese, Japanese, English"
+    "Japanese, English, Simplified Chinese, Traditional Chinese"
   ],
   "70010000035610": [
     "01002A2013648000",
@@ -20461,7 +20461,7 @@
     "01000C50144BE000",
     "Exodemon",
     "2021-05-13",
-    "Portuguese, Traditional Chinese, Japanese, English"
+    "Japanese, English, Portuguese, Chinese"
   ],
   "70010000040024": [
     "0100D89014A0E000",
@@ -20485,7 +20485,7 @@
     "0100C3E014F40000",
     "Fantasy Checkers",
     "2021-05-13",
-    "Japanese, Korean, Italian, Dutch, Simplified Chinese, English, Portuguese, Traditional Chinese, French, Russian, German, Spanish"
+    "Japanese, English, Spanish, French, German, Italian, Dutch, Portuguese, Russian, Korean, Simplified Chinese, Traditional Chinese"
   ],
   "70010000041010": [
     "0100225014F64000",
@@ -20497,37 +20497,37 @@
     "010085D014E02000",
     "妖詩～Youkai Poetry～",
     "2021-05-13",
-    "Traditional Chinese, Simplified Chinese, English"
+    "English, Simplified Chinese, Traditional Chinese"
   ],
   "70010000041316": [
     "0100C9B00D422000",
     "Ping Pong Trick Shot EVOLUTION",
     "2021-05-13",
-    "Japanese, Italian, English, French, Russian, German, Spanish"
+    "Japanese, English, Spanish, French, German, Italian, Russian"
   ],
   "70010000041574": [
     "010025E01450E000",
     "Arcade Archives GUZZLER",
     "2021-05-13",
-    "Japanese, Italian, English, French, German, Spanish"
+    "Japanese, English, Spanish, French, German, Italian"
   ],
   "70010000038635": [
     "0100B4500F7AE000",
     "Famicom偵探俱樂部 消失的繼承人",
     "2021-05-14",
-    "Traditional Chinese, Simplified Chinese, Japanese"
+    "Japanese, Simplified Chinese, Traditional Chinese"
   ],
   "70010000038640": [
     "010078400F7B0000",
     "Famicom偵探俱樂部 站在身後的少女",
     "2021-05-14",
-    "Traditional Chinese, Simplified Chinese, Japanese"
+    "Japanese, Simplified Chinese, Traditional Chinese"
   ],
   "70010000039849": [
     "0100E680149DC000",
     "Arcaea",
     "2021-05-18",
-    "Japanese, Korean, Simplified Chinese, English, Traditional Chinese",
+    "Japanese, English, Korean, Simplified Chinese, Traditional Chinese",
     {
       "dlcs": [
         [
@@ -20585,7 +20585,7 @@
     "01001B300B9BE000",
     "《暗黑破壞神 III》永恆典藏版 (Diablo III: Eternal Collection)",
     "2021-05-20",
-    "Japanese, Korean, Italian, Simplified Chinese, English, Portuguese, Traditional Chinese, French, Russian, German, Spanish",
+    "Japanese, English, Spanish, Portuguese, French, German, Italian, Russian, Korean, Simplified Chinese, Traditional Chinese",
     {
       "dlcs": [
         [
@@ -20685,13 +20685,13 @@
     "01000C6011AC2000",
     "Rusty Spout Rescue Adventure",
     "2021-05-20",
-    "Japanese, Italian, Dutch, English, Portuguese, French, Russian, German, Spanish"
+    "Japanese, English, Spanish, French, German, Italian, Dutch, Portuguese, Russian"
   ],
   "70010000032526": [
     "0100E190117D6000",
     "安琪莉可 Luminarise",
     "2021-05-20",
-    "Traditional Chinese, Simplified Chinese, Japanese",
+    "Japanese, Simplified Chinese, Traditional Chinese",
     {
       "dlcs": [
         [
@@ -20815,7 +20815,7 @@
     "010020C012F48000",
     "Rising Hell",
     "2021-05-20",
-    "Japanese, Korean, Simplified Chinese, English, Portuguese, Traditional Chinese, French, German, Spanish"
+    "Japanese, English, Spanish, Portuguese, French, German, Korean, Simplified Chinese, Traditional Chinese"
   ],
   "70010000035524": [
     "01009DF0135C2000",
@@ -20827,13 +20827,13 @@
     "0100F0E0136BE000",
     "大航海時代Ⅳ with 威力加強版 HD Version",
     "2021-05-20",
-    "Traditional Chinese, Simplified Chinese, Japanese, Korean"
+    "Japanese, Korean, Simplified Chinese, Traditional Chinese"
   ],
   "70010000036413": [
     "0100FBD013AB6000",
     "SnowRunner",
     "2021-05-20",
-    "Korean, Italian, Simplified Chinese, English, Portuguese, Traditional Chinese, French, Russian, German, Spanish",
+    "English, Portuguese, Spanish, French, German, Italian, Russian, Korean, Simplified Chinese, Traditional Chinese",
     {
       "dlcs": [
         [
@@ -21101,19 +21101,19 @@
     "010007B013D3E000",
     "Death end re;Quest（死亡終局 輪迴試煉）",
     "2021-05-20",
-    "Traditional Chinese, Korean"
+    "Korean, Chinese"
   ],
   "70010000038233": [
     "0100BE201427C000",
     "秋葉脫物語: Hellbound & Debriefed",
     "2021-05-20",
-    "Japanese, Korean, Simplified Chinese, English, Traditional Chinese"
+    "Japanese, English, Korean, Simplified Chinese, Traditional Chinese"
   ],
   "70010000038445": [
     "0100D6F012AE6000",
     "楓葉鼠物語",
     "2021-05-20",
-    "Japanese, Korean, Simplified Chinese, English, Traditional Chinese, French, German",
+    "Japanese, English, French, German, Korean, Simplified Chinese, Traditional Chinese",
     {
       "dlcs": [
         [
@@ -21147,19 +21147,19 @@
     "010032D01470A000",
     "Wanna Survive: 活屍戰棋",
     "2021-05-20",
-    "Traditional Chinese, Simplified Chinese, Japanese"
+    "Japanese, Simplified Chinese, Traditional Chinese"
   ],
   "70010000039289": [
     "01007EB014716000",
     "Arcade Archives TASK FORCE HARRIER",
     "2021-05-20",
-    "Japanese, Italian, English, French, German, Spanish"
+    "Japanese, English, Spanish, French, German, Italian"
   ],
   "70010000039339": [
     "010055C014732000",
     "Horned Knight",
     "2021-05-20",
-    "Japanese, Italian, English, Traditional Chinese, French, German, Spanish"
+    "Japanese, English, Spanish, French, German, Italian, Chinese"
   ],
   "70010000039473": [
     "010011A0147CA000",
@@ -21171,19 +21171,19 @@
     "0100030014184000",
     "Manifold Garden",
     "2021-05-20",
-    "Japanese, Korean, Italian, Dutch, Simplified Chinese, English, Portuguese, Traditional Chinese, French, Russian, German, Spanish"
+    "Japanese, English, French, Portuguese, Spanish, German, Italian, Dutch, Russian, Korean, Simplified Chinese, Traditional Chinese"
   ],
   "70010000040313": [
     "0100679014BDC000",
     "三隻老虎的美味之旅(Tiger Trio's Tasty Travels)",
     "2021-05-20",
-    "Japanese, Korean, Italian, English, Portuguese, Traditional Chinese, French, German, Spanish"
+    "Japanese, English, Spanish, French, Portuguese, German, Italian, Korean, Chinese"
   ],
   "70010000040654": [
     "0100E75014D7A000",
     "KASIORI",
     "2021-05-20",
-    "Traditional Chinese, Simplified Chinese, Japanese, English"
+    "Japanese, English, Simplified Chinese, Traditional Chinese"
   ],
   "70010000040973": [
     "01000CA014A10000",
@@ -21195,7 +21195,7 @@
     "01003EB010008000",
     "內飯盒 / inbento",
     "2021-05-20",
-    "Korean, French, Traditional Chinese, Japanese, Simplified Chinese, Portuguese, German, Dutch, Russian, Italian, Spanish, English"
+    "Japanese, English, Spanish, French, German, Italian, Dutch, Portuguese, Russian, Korean, Simplified Chinese, Traditional Chinese"
   ],
   "70010000041631": [
     "0100401014ED8000",
@@ -21207,19 +21207,19 @@
     "01003DA010E8A000",
     "迷托邦",
     "2021-05-21",
-    "Japanese, Korean, Italian, Dutch, Simplified Chinese, English, Traditional Chinese, French, German, Spanish"
+    "Japanese, English, Spanish, French, German, Italian, Dutch, Korean, Simplified Chinese, Traditional Chinese"
   ],
   "70010000039057": [
     "01007D70145F4000",
     "Maneater - 食人鯊",
     "2021-05-25",
-    "Japanese, Korean, Italian, Simplified Chinese, English, Portuguese, Traditional Chinese, French, Russian, German, Spanish"
+    "Japanese, English, Spanish, French, Portuguese, German, Italian, Russian, Korean, Simplified Chinese, Traditional Chinese"
   ],
   "70010000039590": [
     "01008D80148C8000",
     "King of Seas",
     "2021-05-25",
-    "Japanese, Korean, Italian, Simplified Chinese, English, Traditional Chinese, French, Russian, German, Spanish"
+    "Japanese, English, Spanish, French, German, Italian, Russian, Korean, Simplified Chinese, Traditional Chinese"
   ],
   "70010000031465": [
     "01007380121FE000",
@@ -21241,7 +21241,7 @@
     "01006C100EC08000",
     "Minecraft Dungeons",
     "2021-05-27",
-    "Japanese, Korean, Italian, Simplified Chinese, English, Portuguese, Traditional Chinese, French, Russian, German, Spanish",
+    "Japanese, English, Spanish, French, Portuguese, German, Italian, Russian, Korean, Simplified Chinese, Traditional Chinese",
     {
       "dlcs": [
         [
@@ -21299,19 +21299,19 @@
     "0100A05013B5A000",
     "PING REDUX",
     "2021-05-27",
-    "Japanese, Korean, Italian, Simplified Chinese, English, Portuguese, Traditional Chinese, French, German, Spanish"
+    "Japanese, English, Spanish, French, Portuguese, German, Italian, Korean, Simplified Chinese, Traditional Chinese"
   ],
   "70010000037156": [
     "0100BA3013DC8000",
     "Taxi Chaos 酷飆計程車",
     "2021-05-27",
-    "Japanese, Korean, Italian, Dutch, Simplified Chinese, English, Portuguese, Traditional Chinese, French, Russian, German, Spanish"
+    "Japanese, English, Spanish, French, German, Italian, Dutch, Portuguese, Russian, Korean, Simplified Chinese, Traditional Chinese"
   ],
   "70010000037290": [
     "0100912013E2C000",
     "魔界戰記DISGAEA６",
     "2021-05-27",
-    "Traditional Chinese, Simplified Chinese, Japanese, Korean",
+    "Japanese, Korean, Simplified Chinese, Traditional Chinese",
     {
       "dlcs": [
         [
@@ -21405,13 +21405,13 @@
     "0100267013F04000",
     "Hentai vs. Evil",
     "2021-05-27",
-    "Japanese, Korean, Italian, Simplified Chinese, English, Portuguese, Traditional Chinese, French, Russian, German, Spanish"
+    "Japanese, English, Spanish, French, Portuguese, German, Italian, Russian, Korean, Simplified Chinese, Traditional Chinese"
   ],
   "70010000037710": [
     "0100298014030000",
     "圓滾地球變四方!? 數位方塊地球防衛軍 EARTH DEFENSE FORCE: WORLD BROTHERS",
     "2021-05-27",
-    "Japanese, Korean, Simplified Chinese, English, Traditional Chinese",
+    "Japanese, English, Korean, Simplified Chinese, Traditional Chinese",
     {
       "dlcs": [
         [
@@ -21541,49 +21541,49 @@
     "01008C2014340000",
     "World’s End Club",
     "2021-05-27",
-    "Japanese, Korean, Italian, Dutch, Simplified Chinese, English, Portuguese, Traditional Chinese, French, Russian, German, Spanish"
+    "Japanese, English, French, Portuguese, Spanish, German, Italian, Dutch, Russian, Korean, Simplified Chinese, Traditional Chinese"
   ],
   "70010000038731": [
     "01003200144CA000",
     "Arcade Archives TIME PILOT '84",
     "2021-05-27",
-    "Japanese, Italian, English, French, German, Spanish"
+    "Japanese, English, Spanish, French, German, Italian"
   ],
   "70010000039219": [
     "0100F4C0146C8000",
     "Mahluk",
     "2021-05-27",
-    "Japanese, Italian, English, Portuguese, Traditional Chinese, French, Russian, Spanish"
+    "Japanese, English, Spanish, French, Italian, Portuguese, Russian, Chinese"
   ],
   "70010000039486": [
     "01004FC0147DC000",
     "Kids Play 拼圖：動物、車輛等等",
     "2021-05-27",
-    "Japanese, Korean, Italian, Dutch, Simplified Chinese, English, Portuguese, Traditional Chinese, French, Russian, German, Spanish"
+    "Japanese, English, Spanish, French, Portuguese, German, Italian, Dutch, Russian, Korean, Simplified Chinese, Traditional Chinese"
   ],
   "70010000039527": [
     "010087D014852000",
     "Kids Play 城堡冒險",
     "2021-05-27",
-    "Japanese, Korean, Italian, Dutch, Simplified Chinese, English, Portuguese, Traditional Chinese, French, Russian, German, Spanish"
+    "Japanese, English, Spanish, French, Portuguese, German, Italian, Dutch, Russian, Korean, Simplified Chinese, Traditional Chinese"
   ],
   "70010000039530": [
     "0100F12014856000",
     "Kids Play 動物叫聲遊戲",
     "2021-05-27",
-    "Japanese, Korean, Italian, Dutch, Simplified Chinese, English, Portuguese, Traditional Chinese, French, Russian, German, Spanish"
+    "Japanese, English, Spanish, French, Portuguese, German, Italian, Dutch, Russian, Korean, Simplified Chinese, Traditional Chinese"
   ],
   "70010000039533": [
     "0100A48014858000",
     "Kids Play 動物卡片遊戲 卡片配對遊戲",
     "2021-05-27",
-    "Japanese, Korean, Italian, Dutch, Simplified Chinese, English, Portuguese, Traditional Chinese, French, Russian, German, Spanish"
+    "Japanese, English, Spanish, French, Portuguese, German, Italian, Dutch, Russian, Korean, Simplified Chinese, Traditional Chinese"
   ],
   "70010000039540": [
     "010046D014860000",
     "Kids Play 形狀拼圖",
     "2021-05-27",
-    "Japanese, Korean, Italian, Dutch, Simplified Chinese, English, Portuguese, Traditional Chinese, French, Russian, German, Spanish"
+    "Japanese, English, Spanish, French, Portuguese, German, Italian, Dutch, Russian, Korean, Simplified Chinese, Traditional Chinese"
   ],
   "70010000040953": [
     "0100187011F8E000",
@@ -21595,13 +21595,13 @@
     "010094F01328C000",
     "Castle of no Escape",
     "2021-05-27",
-    "Russian, Korean, English"
+    "English, Russian, Korean"
   ],
   "70010000041495": [
     "01000810151FA000",
     "LiEat",
     "2021-05-27",
-    "Portuguese, Traditional Chinese, Japanese, English"
+    "Japanese, English, Portuguese, Chinese"
   ],
   "70010000042088": [
     "0100D69015042000",
@@ -62349,6 +62349,12 @@
           "暂无",
           "五顏六色高爾夫球 9",
           "2026-10-21"
+        ],
+        [
+          "70050000086390",
+          "暂无",
+          "五顏六色高爾夫球 10",
+          "2026-12-17"
         ]
       ]
     }
@@ -79971,6 +79977,12 @@
           "暂无",
           "Border Police: Contraband Simulator 2024 – Frontier Skies",
           "2026-08-06"
+        ],
+        [
+          "70050000085275",
+          "暂无",
+          "Border Police: Contraband Simulator 2024 – Army Base",
+          "2026-12-17"
         ]
       ]
     }
@@ -84191,6 +84203,12 @@
           "01004EB020805002",
           "Damage x2 - Alter Age",
           "2025-03-07"
+        ],
+        [
+          "70050000086674",
+          "暂无",
+          "Alter Age - Nintendo Switch 2 Edition升級通行證",
+          "2026-12-17"
         ]
       ]
     }
@@ -85667,6 +85685,12 @@
           "暂无",
           "Vagrus - The Riven Realms Cultured Supporter Pack",
           "2026-09-11"
+        ],
+        [
+          "70050000086638",
+          "暂无",
+          "Vagrus - The Riven Realms Vocative Supporter Pack",
+          "2026-12-17"
         ]
       ]
     }
@@ -93983,6 +94007,12 @@
           "暂无",
           "Ants Empire Colony: Power Surge",
           "2026-06-18"
+        ],
+        [
+          "70050000086237",
+          "暂无",
+          "Ants Empire Colony: New Tune",
+          "2026-12-17"
         ]
       ]
     }
@@ -103183,6 +103213,12 @@
           "暂无",
           "水豚包",
           "2026-10-21"
+        ],
+        [
+          "70050000086388",
+          "暂无",
+          "健身房和健美",
+          "2026-12-17"
         ]
       ]
     }
@@ -104255,7 +104291,17 @@
     "0100DA40256D4000",
     "Sugoroku New Year's Party",
     "2025-12-25",
-    "English, Japanese"
+    "English, Japanese",
+    {
+      "dlcs": [
+        [
+          "70050000086178",
+          "暂无",
+          "More New Year's Fun Pack",
+          "2026-12-25"
+        ]
+      ]
+    }
   ],
   "70010000106881": [
     "010027C0258CA000",
@@ -104313,7 +104359,17 @@
     "0100518025B78000",
     "Ram Simulator",
     "2025-12-25",
-    "English"
+    "English",
+    {
+      "dlcs": [
+        [
+          "70050000086398",
+          "暂无",
+          "Ram Simulator: Cozy Chaos",
+          "2026-12-17"
+        ]
+      ]
+    }
   ],
   "70010000109528": [
     "01002BA025C28000",
@@ -108055,6 +108111,12 @@
           "暂无",
           "Frost Survival – Winter: Energy Surge",
           "2026-06-18"
+        ],
+        [
+          "70050000085375",
+          "暂无",
+          "Frost Survival - Winter: Cold Survival",
+          "2026-12-17"
         ]
       ]
     }
@@ -108793,7 +108855,17 @@
     "01006020270B0000",
     "Escape From Duck",
     "2026-03-12",
-    "English"
+    "English",
+    {
+      "dlcs": [
+        [
+          "70050000086249",
+          "暂无",
+          " Escape From Duck - Survivor’s Edge",
+          "2026-12-17"
+        ]
+      ]
+    }
   ],
   "70010000117756": [
     "01006470270F0000",
@@ -109897,6 +109969,12 @@
           "0100CC0026B19001",
           "Evil Cat Simulator vs Granny: Chaos Splash",
           "2026-05-11"
+        ],
+        [
+          "70050000086394",
+          "暂无",
+          "Evil Cat Simulator vs Granny: Terror Reborn",
+          "2026-12-17"
         ]
       ]
     }
@@ -114425,6 +114503,12 @@
           "暂无",
           "Serious Carnage - Adrenaline Shooter: Rapid Movement Pack",
           "2026-11-26"
+        ],
+        [
+          "70050000086464",
+          "暂无",
+          "Serious Carnage - Adrenaline Shooter: Maximum Vitality",
+          "2026-12-17"
         ]
       ]
     }
@@ -116461,7 +116545,17 @@
     "0100A740282DE000",
     "Wheelie Life Simulator",
     "2026-07-09",
-    "English"
+    "English",
+    {
+      "dlcs": [
+        [
+          "70050000086443",
+          "暂无",
+          "Wheelie Life Simulator: Rider Capital",
+          "2026-12-17"
+        ]
+      ]
+    }
   ],
   "70010000125239": [
     "010037C022390000",
@@ -121333,6 +121427,12 @@
           "暂无",
           "All Aboard! 全員登船！",
           "2026-09-17"
+        ],
+        [
+          "70050000084352",
+          "暂无",
+          "Songs of the Path 道路之歌",
+          "2026-12-17"
         ]
       ]
     }
@@ -127523,6 +127623,12 @@
           "暂无",
           "Classics on Screen",
           "2026-12-10"
+        ],
+        [
+          "70050000086227",
+          "暂无",
+          "Dancing Classics",
+          "2026-12-17"
         ]
       ]
     }
@@ -129883,11 +129989,63 @@
     "2026-12-16",
     "English, Japanese, Korean, Simplified Chinese, Traditional Chinese"
   ],
+  "70010000050178": [
+    "0100B91017808000",
+    "Silver Tale",
+    "2026-12-17",
+    "English, French, German, Italian, Portuguese, Spanish"
+  ],
+  "70010000067968": [
+    "0100DC601B96E000",
+    "Dungeons of Dreadrock 2 - The Dead King's Secret",
+    "2026-12-17",
+    "English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
+  ],
+  "70010000105544": [
+    "0100316025376000",
+    "Dome Keeper 穹頂守護者",
+    "2026-12-17",
+    "English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese",
+    {
+      "dlcs": [
+        [
+          "70050000085243",
+          "暂无",
+          "Dome Keeper: Engineer Gear Pack",
+          "2026-12-17"
+        ],
+        [
+          "70050000085249",
+          "暂无",
+          "穹頂守護者：顧問裝備包",
+          "2026-12-17"
+        ],
+        [
+          "70050000085255",
+          "暂无",
+          "Dome Keeper: The Lost Keepers",
+          "2026-12-17"
+        ]
+      ]
+    }
+  ],
+  "70010000116872": [
+    "0400FDC026EA0000",
+    "M.E.O.W. MINI'S EXPLORATION OF WONDERS",
+    "2026-12-17",
+    "English, French, German, Italian, Japanese, Spanish"
+  ],
   "70010000119700": [
     "010031C027582000",
     "Cendrillon palikA 灰姑娘的玻璃鞋",
     "2026-12-17",
     "Traditional Chinese"
+  ],
+  "70010000123048": [
+    "0100344027D4C000",
+    "Hentai Panty: Nothing Hidden",
+    "2026-12-17",
+    "English, Japanese, Russian"
   ],
   "70010000125578": [
     "01004E102848E000",
@@ -129895,11 +130053,35 @@
     "2026-12-17",
     "English, French, German, Italian, Japanese, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
   ],
+  "70010000128007": [
+    "010011C028A2A000",
+    "Arcade Archives RIDGE RACER 2",
+    "2026-12-17",
+    "English, French, German, Italian, Japanese, Spanish"
+  ],
+  "70010000128013": [
+    "040014C028A2C000",
+    "Arcade Archives 2 RIDGE RACER 2",
+    "2026-12-17",
+    "English, French, German, Italian, Japanese, Spanish"
+  ],
   "70010000128086": [
     "0100D3C028A50000",
     "Dancin' Divas",
     "2026-12-17",
     "English, Portuguese, Spanish"
+  ],
+  "70010000128193": [
+    "0100F7B028AAE000",
+    "Mukuro no Rasen",
+    "2026-12-17",
+    "English, Japanese"
+  ],
+  "70010000128201": [
+    "0400ABD028AB0000",
+    "Console Archives NEKOZAMURAI",
+    "2026-12-17",
+    "Japanese"
   ],
   "70010000128880": [
     "010060B028C18000",
@@ -129918,6 +130100,24 @@
     "Mamokko",
     "2026-12-17",
     "Dutch, English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
+  ],
+  "70010000133507": [
+    "0100905029874000",
+    "Race Condition",
+    "2026-12-17",
+    "Dutch, English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
+  ],
+  "70010000134914": [
+    "04005B2029C60000",
+    "Arcade Archives 2 RADICAL RADIAL",
+    "2026-12-17",
+    "English, French, German, Italian, Japanese, Spanish"
+  ],
+  "70010000135034": [
+    "010061F026786000",
+    "My Unicorn Ranch",
+    "2026-12-17",
+    "Dutch, English, French, German, Italian, Portuguese, Russian, Spanish"
   ],
   "70010000135331": [
     "0100BFA029D98000",
@@ -129960,6 +130160,18 @@
     "Polarity War",
     "2026-12-17",
     "Dutch, English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
+  ],
+  "70010000139570": [
+    "010070F02A972000",
+    "Dog From Hell",
+    "2026-12-17",
+    "Dutch, English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
+  ],
+  "70010000139697": [
+    "0100A8702A642000",
+    "Handle with Care!",
+    "2026-12-17",
+    "English, French, German, Italian, Japanese, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
   ],
   "70010000139790": [
     "010052302A9DC000",
@@ -130015,6 +130227,54 @@
     "2026-12-17",
     "English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
   ],
+  "70010000141589": [
+    "040076802ADD8000",
+    "RollerCoaster Tycoon 3 Complete Edition",
+    "2026-12-17",
+    "Dutch, English, French, German, Italian, Spanish"
+  ],
+  "70010000141779": [
+    "010044D02AEA4000",
+    "You Are Not Welcome",
+    "2026-12-17",
+    "English"
+  ],
+  "70010000141789": [
+    "01005FD02AEA8000",
+    "Snap the Cat",
+    "2026-12-17",
+    "English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
+  ],
+  "70010000141899": [
+    "01004640297DC000",
+    "Queen's Garden Christmas",
+    "2026-12-17",
+    "Dutch, English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
+  ],
+  "70010000142192": [
+    "010014D02AFB0000",
+    "Cats and Cards Collector's Edition",
+    "2026-12-17",
+    "Dutch, English, French, German, Italian, Portuguese, Spanish"
+  ],
+  "70010000142409": [
+    "010065902B01C000",
+    "Dark Fantasy Girls 3",
+    "2026-12-17",
+    "English, Japanese, Russian"
+  ],
+  "70010000142585": [
+    "010003602B078000",
+    "Match Ventures 3",
+    "2026-12-17",
+    "English, French, German, Italian, Spanish"
+  ],
+  "70010000142697": [
+    "010018202B0C8000",
+    "Twilight Mahjong Manor",
+    "2026-12-17",
+    "English"
+  ],
   "70010000142727": [
     "01002D202B09A000",
     "Rocky Castle",
@@ -130027,15 +130287,33 @@
     "2026-12-17",
     "English"
   ],
+  "70010000143013": [
+    "010003502B19C000",
+    "NARA☆KOI",
+    "2026-12-17",
+    "Dutch, English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
+  ],
   "70010000143025": [
     "010014E02B19E000",
     "捏捏樂工坊",
     "2026-12-17",
     "Dutch, English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
   ],
+  "70010000143082": [
+    "01002C302B1C4000",
+    "Hentai Demon Girls",
+    "2026-12-17",
+    "English, Japanese, Russian"
+  ],
   "70010000143609": [
     "0100BC102B09E000",
     "Colorail",
+    "2026-12-17",
+    "Dutch, English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
+  ],
+  "70010000143694": [
+    "0100C2202B3C4000",
+    "Let's Travel: Welcome to Land of Creatures from Legends",
     "2026-12-17",
     "Dutch, English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
   ],
@@ -130063,11 +130341,29 @@
     "2026-12-22",
     "English, French, Spanish"
   ],
+  "70010000146999": [
+    "0100FDA02B5C0000",
+    "IROMIZU",
+    "2026-12-23",
+    "English, French, German, Italian, Japanese, Korean, Simplified Chinese, Spanish, Traditional Chinese"
+  ],
+  "70010000060557": [
+    "0100C06019D3E000",
+    "巴掌城 (Slap City)",
+    "2026-12-24",
+    "English, Japanese, Simplified Chinese, Traditional Chinese"
+  ],
   "70010000115734": [
     "01002AB026B50000",
     "茉莉花之炯 天命華燭傳",
     "2026-12-24",
     "Traditional Chinese"
+  ],
+  "70010000118341": [
+    "0100D73027286000",
+    "Football Legends 2026",
+    "2026-12-24",
+    "English, French, German, Italian, Japanese, Korean, Portuguese, Spanish, Traditional Chinese"
   ],
   "70010000119720": [
     "01001700241E4000",
@@ -130081,11 +130377,29 @@
     "2026-12-24",
     "English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
   ],
+  "70010000123005": [
+    "0100FEE027D3C000",
+    "Formula Racing Pro 2027",
+    "2026-12-24",
+    "English, French, German, Italian, Japanese, Korean, Portuguese, Spanish, Traditional Chinese"
+  ],
   "70010000123587": [
     "010095B027EBE000",
     "逃脫遊戲 R00M 14",
     "2026-12-24",
     "Dutch, English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
+  ],
+  "70010000125288": [
+    "0100BA402831E000",
+    "魔法奇遇 ～有苦衷的少女為贏取未來前往異國魔法學校留學～",
+    "2026-12-24",
+    "Traditional Chinese"
+  ],
+  "70010000125684": [
+    "0100C560284D8000",
+    "Jurassic Pork",
+    "2026-12-24",
+    "Dutch, English, French, German, Italian, Japanese, Korean, Portuguese, Simplified Chinese, Spanish, Traditional Chinese"
   ],
   "70010000131039": [
     "0100BA20291FC000",
@@ -130099,6 +130413,60 @@
     "2026-12-24",
     "English, French, German, Italian, Japanese, Korean, Russian, Simplified Chinese, Spanish, Traditional Chinese"
   ],
+  "70010000135931": [
+    "01008AC029F28000",
+    "斷正真兇 ─ 偵探查理和復仇者森",
+    "2026-12-24",
+    "English, Japanese, Traditional Chinese"
+  ],
+  "70010000137716": [
+    "040041D02A45C000",
+    "大家一起找！嘛逗哩咔 -魔法租房-的出口",
+    "2026-12-24",
+    "English, Japanese, Korean, Simplified Chinese, Traditional Chinese"
+  ],
+  "70010000138105": [
+    "010079302A562000",
+    "Magic Canvas: Coloring Book",
+    "2026-12-24",
+    "English, French, German, Italian, Japanese, Korean, Portuguese, Spanish, Traditional Chinese"
+  ],
+  "70010000138117": [
+    "01000AA02A56E000",
+    "Kids Corner: Jigsaw Puzzle",
+    "2026-12-24",
+    "English, French, German, Italian, Japanese, Korean, Portuguese, Spanish, Traditional Chinese"
+  ],
+  "70010000138123": [
+    "010005502A570000",
+    "Flappy Dino",
+    "2026-12-24",
+    "Dutch, English, French, German, Italian, Japanese, Korean, Portuguese, Simplified Chinese, Spanish, Traditional Chinese"
+  ],
+  "70010000138147": [
+    "0100D8602A578000",
+    "Pixel Snake Classic",
+    "2026-12-24",
+    "Dutch, English, French, German, Italian, Japanese, Korean, Portuguese, Simplified Chinese, Spanish, Traditional Chinese"
+  ],
+  "70010000138464": [
+    "0100D5702A670000",
+    "Smash Buddies Tennis",
+    "2026-12-24",
+    "Dutch, English, French, German, Italian, Japanese, Korean, Portuguese, Simplified Chinese, Spanish, Traditional Chinese"
+  ],
+  "70010000138950": [
+    "0100EDF02A7D8000",
+    "Alaska Trucker: Cold Frontier",
+    "2026-12-24",
+    "English, French, German, Italian, Japanese, Korean, Portuguese, Spanish, Traditional Chinese"
+  ],
+  "70010000139118": [
+    "0100ADE02A83E000",
+    "Pet Groomer: Puppy Spa",
+    "2026-12-24",
+    "English, French, German, Italian, Japanese, Korean, Portuguese, Spanish, Traditional Chinese"
+  ],
   "70010000140220": [
     "01006A402AAC6000",
     "Croc’s World Construction Kit 3",
@@ -130110,6 +130478,12 @@
     "The Smiling Flesh",
     "2026-12-24",
     "Dutch, English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
+  ],
+  "70010000140749": [
+    "0100BA3013762000",
+    "Paper Train: Rush",
+    "2026-12-24",
+    "English"
   ],
   "70010000140891": [
     "0100D4B02AC60000",
@@ -130123,6 +130497,12 @@
     "2026-12-24",
     "English, Japanese, Korean, Simplified Chinese, Spanish, Traditional Chinese"
   ],
+  "70010000140981": [
+    "0100C8F02A848000",
+    "DripAndDraw",
+    "2026-12-24",
+    "English"
+  ],
   "70010000141108": [
     "0100F0202ACCC000",
     "轉生成三角錐：戀愛之路 女孩篇 (Reborn as a Traffic Cone: Road to Love Girls)",
@@ -130135,11 +130515,47 @@
     "2026-12-24",
     "English, Japanese, Korean, Simplified Chinese, Spanish, Traditional Chinese"
   ],
+  "70010000141566": [
+    "010059500EA0E000",
+    "Impossible Draw",
+    "2026-12-24",
+    "English"
+  ],
+  "70010000141988": [
+    "01002CE02AF02000",
+    "Lumi：霧中的貓",
+    "2026-12-24",
+    "Dutch, English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
+  ],
+  "70010000143145": [
+    "0100CDF02B264000",
+    "與美麗老婆的 幸福新婚生活 ：甜蜜日常拼圖",
+    "2026-12-24",
+    "English, Japanese, Korean, Traditional Chinese"
+  ],
+  "70010000143297": [
+    "010074102B29C000",
+    "獨佔大姊姊！？兔女郎美女的轉轉拼圖",
+    "2026-12-24",
+    "English, Japanese, Korean, Traditional Chinese"
+  ],
   "70010000143626": [
     "010008702B38A000",
     "Canyon Gliding",
     "2026-12-24",
     "English"
+  ],
+  "70010000143718": [
+    "0100A3702B3D2000",
+    "巫女抽卡模擬器",
+    "2026-12-24",
+    "English, Japanese, Traditional Chinese"
+  ],
+  "70010000143759": [
+    "010063702B3E2000",
+    "TORI GAME",
+    "2026-12-24",
+    "English, French, German, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
   ],
   "70010000144659": [
     "01002C102B60A000",
@@ -130153,11 +130569,29 @@
     "2026-12-24",
     "Dutch, English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
   ],
+  "70010000145706": [
+    "010036102B84A000",
+    "Find The Needle: Haystack Hunt",
+    "2026-12-24",
+    "English"
+  ],
   "70010000146264": [
     "01000DA02B748000",
     "提示猜漢字！",
     "2026-12-24",
     "English, Japanese, Traditional Chinese"
+  ],
+  "70010000141051": [
+    "0100EE402ACB2000",
+    "WTF冬季運動會：動漫滑雪女孩大暴走 (WTF Winter Games: Anime Ski Girls Gone Wild)",
+    "2026-12-31",
+    "English, Japanese, Korean, Simplified Chinese, Spanish, Traditional Chinese"
+  ],
+  "70010000141068": [
+    "01003C302ACB4000",
+    "WTF冬季運動會：動漫滑雪型男大暴走 (WTF Winter Games: Anime Ski Boys Gone Wild)",
+    "2026-12-31",
+    "English, Japanese, Korean, Simplified Chinese, Spanish, Traditional Chinese"
   ],
   "70010000146228": [
     "010037401DDCA000",
@@ -130170,6 +130604,12 @@
     "破門 (Breaking Gates)",
     "2027-01-07",
     "Dutch, English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
+  ],
+  "70010000132722": [
+    "0100A0F029686000",
+    "Dice Mice",
+    "2027-01-07",
+    "English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
   ],
   "70010000136347": [
     "0100E3202A00C000",
@@ -130201,6 +130641,18 @@
     "2027-01-07",
     "English"
   ],
+  "70010000143066": [
+    "0100B1602B1BE000",
+    "Plushy Valley",
+    "2027-01-07",
+    "English, French, German, Japanese"
+  ],
+  "70010000144154": [
+    "010063E02B4C0000",
+    "Palisade Provisions",
+    "2027-01-07",
+    "English, French, German, Italian, Japanese, Portuguese, Russian, Spanish"
+  ],
   "70010000145543": [
     "010059302B7FE000",
     "Pierogi Hero",
@@ -130212,6 +130664,12 @@
     "Armatus",
     "2027-01-08",
     "English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
+  ],
+  "70010000140960": [
+    "040094202A5E0000",
+    "破碎怪談：切勿直視",
+    "2027-01-11",
+    "English, French, German, Italian, Japanese, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
   ],
   "70010000099562": [
     "0100A9C023F3A000",
@@ -130279,6 +130737,12 @@
     "2027-01-14",
     "English"
   ],
+  "70010000141386": [
+    "01006CC02AD60000",
+    "Paddle Trouble",
+    "2027-01-14",
+    "Dutch, English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Spanish"
+  ],
   "70010000143383": [
     "010098502B2C2000",
     "打牌地牢",
@@ -130291,11 +130755,23 @@
     "2027-01-21",
     "English, German, Simplified Chinese, Traditional Chinese"
   ],
+  "70010000082221": [
+    "01003E101F67C000",
+    "Pixel Wars",
+    "2027-01-21",
+    "English"
+  ],
   "70010000098318": [
     "01004230239A2000",
     "Temtem: Swarm",
     "2027-01-21",
     "English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
+  ],
+  "70010000125236": [
+    "0100DCD02834A000",
+    "Delve Survivors™: A Dungeon Roguelike",
+    "2027-01-21",
+    "English, French, German, Italian, Japanese, Portuguese, Russian, Spanish"
   ],
   "70010000130710": [
     "0400FF7026E18000",
@@ -130303,11 +130779,35 @@
     "2027-01-21",
     "English, French, German, Italian, Spanish"
   ],
+  "70010000136835": [
+    "01008590278BA000",
+    "One King is Enough",
+    "2027-01-21",
+    "English, Japanese, Simplified Chinese, Traditional Chinese"
+  ],
+  "70010000136848": [
+    "0100CD602A15C000",
+    "節奏旅社",
+    "2027-01-21",
+    "English, French, German, Italian, Japanese, Korean, Russian, Simplified Chinese, Spanish, Traditional Chinese"
+  ],
   "70010000139383": [
     "0400E0C02A906000",
     "TALAKA",
     "2027-01-21",
     "English"
+  ],
+  "70010000140331": [
+    "04004FC02AB10000",
+    "Delve Survivors™: A Dungeon Roguelike",
+    "2027-01-21",
+    "English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
+  ],
+  "70010000140533": [
+    "0100D7D02AB8E000",
+    " Find My Frogs: Branches",
+    "2027-01-21",
+    "Dutch, English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
   ],
   "70010000141426": [
     "010035D02862A000",
@@ -130455,6 +130955,12 @@
     "2027-02-11",
     "English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
   ],
+  "70010000145016": [
+    "0100F2F02B712000",
+    "Lancealot",
+    "2027-02-11",
+    "English"
+  ],
   "70010000120173": [
     "0400A0A02767C000",
     "《古墓奇兵：亞特蘭提斯遺跡》",
@@ -130496,6 +131002,74 @@
     "FINAL FANTASY VII REVELATION",
     "2027-04-08",
     "Traditional Chinese, Korean, Simplified Chinese"
+  ],
+  "70010000116863": [
+    "0100462026E9C000",
+    "ROCKMAN: Dual Override",
+    "2027-04-23",
+    "English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese",
+    {
+      "dlcs": [
+        [
+          "70050000084898",
+          "暂无",
+          "技能晶片「超級組件NEO」",
+          "2027-04-23"
+        ],
+        [
+          "70050000084899",
+          "暂无",
+          "技能晶片「合金旋刃」",
+          "2027-04-23"
+        ],
+        [
+          "70050000084900",
+          "暂无",
+          "《洛克人》系列歷代關卡背景音樂（改編版）",
+          "2027-04-23"
+        ],
+        [
+          "70050000084902",
+          "暂无",
+          "偽裝外觀套組「蘿露＆萊特博士＆威利博士」",
+          "2027-04-23"
+        ]
+      ]
+    }
+  ],
+  "70010000133891": [
+    "04004370299E6000",
+    "ROCKMAN: Dual Override",
+    "2027-04-23",
+    "English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese",
+    {
+      "dlcs": [
+        [
+          "70050000084920",
+          "暂无",
+          "技能晶片「超級組件NEO」",
+          "2027-04-23"
+        ],
+        [
+          "70050000084921",
+          "暂无",
+          "偽裝外觀套組「蘿露＆萊特博士＆威利博士」",
+          "2027-04-23"
+        ],
+        [
+          "70050000084922",
+          "暂无",
+          "技能晶片「合金旋刃」",
+          "2027-04-23"
+        ],
+        [
+          "70050000084923",
+          "暂无",
+          "《洛克人》系列歷代關卡背景音樂（改編版）",
+          "2027-04-23"
+        ]
+      ]
+    }
   ],
   "70010000114588": [
     "04006E20267AA000",
