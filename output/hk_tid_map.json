@@ -6807,7 +6807,7 @@
     "01006C100EC08000",
     "Minecraft Dungeons",
     "2021-05-27",
-    "Japanese, English, Spanish, French, Portuguese, German, Italian, Russian, Korean, Simplified Chinese, Traditional Chinese"
+    "Japanese, Korean, Italian, Simplified Chinese, English, Portuguese, Traditional Chinese, French, Russian, German, Spanish"
   ],
   "70010000034579": [
     "0100FE9013182000",
@@ -7707,7 +7707,7 @@
     "0100C4F012DDA000",
     "Cris Tales 水晶傳奇",
     "2021-07-20",
-    "Japanese, Korean, Italian, Simplified Chinese, English, Traditional Chinese, French, Russian, German, Spanish"
+    "Japanese, English, Spanish, French, German, Italian, Russian, Korean, Simplified Chinese, Traditional Chinese"
   ],
   "70010000044230": [
     "0100BB601409A000",
@@ -8427,7 +8427,7 @@
     "010071B014F76000",
     "Rustler 駿馬大盜",
     "2021-09-02",
-    "Japanese, Korean, Italian, Simplified Chinese, English, Portuguese, Traditional Chinese, French, Russian, German, Spanish"
+    "Japanese, English, Portuguese, Spanish, French, German, Italian, Russian, Korean, Simplified Chinese, Traditional Chinese"
   ],
   "70010000041250": [
     "010026E015096000",
@@ -20745,7 +20745,7 @@
     "01001F801AC54000",
     "特拉斯學徒2 (Teslagrad 2)",
     "2023-04-20",
-    "French, Traditional Chinese, Korean, Simplified Chinese, English, German, Spanish, Russian, Italian"
+    "English, Spanish, French, German, Italian, Russian, Korean, Simplified Chinese, Traditional Chinese"
   ],
   "70010000065170": [
     "01008E40192CE000",
@@ -20763,7 +20763,7 @@
     "010009701B192000",
     "特斯拉之塔重製版 (Teslagrad Remastered)",
     "2023-04-20",
-    "French, Dutch, Japanese, Portuguese, Traditional Chinese, Korean, Simplified Chinese, English, German, Spanish, Russian, Italian"
+    "Japanese, English, Portuguese, Spanish, French, German, Italian, Dutch, Russian, Korean, Simplified Chinese, Traditional Chinese"
   ],
   "70010000066549": [
     "010089301B35E000",
@@ -20799,7 +20799,7 @@
     "01006C201AC52000",
     "心淵夢境 (Afterimage)",
     "2023-04-25",
-    "French, Italian, Portuguese, Traditional Chinese, Korean, Simplified Chinese, English, German, Spanish, Russian, Japanese"
+    "Japanese, English, Portuguese, Spanish, French, German, Italian, Russian, Korean, Simplified Chinese, Traditional Chinese"
   ],
   "70010000052679": [
     "010083D0180A6000",
@@ -67582,6 +67582,12 @@
     "節奏旅社",
     "2027-01-21",
     "English, French, German, Italian, Japanese, Korean, Russian, Simplified Chinese, Spanish, Traditional Chinese"
+  ],
+  "70010000137456": [
+    "010021202A3A8000",
+    "殊途落幕 ─蝶華的鳥籠─",
+    "2027-01-21",
+    "English, Japanese, Simplified Chinese, Traditional Chinese"
   ],
   "70010000139383": [
     "0400E0C02A906000",
