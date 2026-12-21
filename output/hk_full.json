@@ -98991,7 +98991,17 @@
     "0100BFC023D78000",
     "The Cabin Factory",
     "2025-10-16",
-    "English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
+    "English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese",
+    {
+      "dlcs": [
+        [
+          "70050000085890",
+          "暂无",
+          "The Cabin Factory - Supporters Pack",
+          "2026-12-21"
+        ]
+      ]
+    }
   ],
   "70010000099812": [
     "0100C27024034000",
@@ -130350,6 +130360,12 @@
     "Air Gun Shooter",
     "2026-12-17",
     "English"
+  ],
+  "70010000114509": [
+    "010015E026778000",
+    "3D MiniGolf - Makeover-Edition",
+    "2026-12-21",
+    "English, French, German, Italian, Spanish"
   ],
   "70010000141131": [
     "0400F4302ACD2000",
