@@ -6807,7 +6807,7 @@
     "01006C100EC08000",
     "Minecraft Dungeons",
     "2021-05-27",
-    "Japanese, Korean, Italian, Simplified Chinese, English, Portuguese, Traditional Chinese, French, Russian, German, Spanish"
+    "Japanese, English, Spanish, French, Portuguese, German, Italian, Russian, Korean, Simplified Chinese, Traditional Chinese"
   ],
   "70010000034579": [
     "0100FE9013182000",
@@ -6921,7 +6921,7 @@
     "0100783013EC0000",
     "Port Royale 4",
     "2021-05-28",
-    "Traditional Chinese, Simplified Chinese, Korean, English"
+    "English, Korean, Simplified Chinese, Traditional Chinese"
   ],
   "70010000039238": [
     "01007D20146EA000",
@@ -67163,11 +67163,23 @@
     "2026-12-21",
     "English, French, German, Italian, Spanish"
   ],
+  "70010000127886": [
+    "04000A1028A08000",
+    "The Alighieri Circle: Dante's Bloodline",
+    "2026-12-22",
+    "English, French, German, Italian, Japanese, Portuguese, Russian, Spanish"
+  ],
   "70010000141131": [
     "0400F4302ACD2000",
     "SOMBRAS: negative frames",
     "2026-12-22",
     "English, French, Spanish"
+  ],
+  "70010000144549": [
+    "01007AE01E1DC000",
+    "Franchise Tycoon",
+    "2026-12-22",
+    "Dutch, English, French, German, Italian, Japanese, Korean, Spanish"
   ],
   "70010000146999": [
     "0100FDA02B5C0000",
@@ -67749,6 +67761,12 @@
     "0400B960276E2000",
     "Yu-Gi-Oh! TAG FORCE GX",
     "2027-02-16",
+    "English, French, German, Japanese, Portuguese, Simplified Chinese, Spanish, Traditional Chinese"
+  ],
+  "70010000111706": [
+    "01001F0026114000",
+    "浮島防線 (Islets Defense)",
+    "2027-02-18",
     "English, French, German, Japanese, Portuguese, Simplified Chinese, Spanish, Traditional Chinese"
   ],
   "70010000133231": [

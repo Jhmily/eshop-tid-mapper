@@ -21241,7 +21241,7 @@
     "01006C100EC08000",
     "Minecraft Dungeons",
     "2021-05-27",
-    "Japanese, Korean, Italian, Simplified Chinese, English, Portuguese, Traditional Chinese, French, Russian, German, Spanish",
+    "Japanese, English, Spanish, French, Portuguese, German, Italian, Russian, Korean, Simplified Chinese, Traditional Chinese",
     {
       "dlcs": [
         [
@@ -21613,7 +21613,7 @@
     "0100783013EC0000",
     "Port Royale 4",
     "2021-05-28",
-    "Traditional Chinese, Simplified Chinese, Korean, English",
+    "English, Korean, Simplified Chinese, Traditional Chinese",
     {
       "dlcs": [
         [
@@ -58817,6 +58817,12 @@
           "暂无",
           "奇蹟馬戲團",
           "2026-08-26"
+        ],
+        [
+          "70050000086679",
+          "暂无",
+          "像素勇者之旅",
+          "2026-12-21"
         ]
       ]
     }
@@ -103551,6 +103557,12 @@
           "暂无",
           "夜色微醺",
           "2026-05-14"
+        ],
+        [
+          "70050000086737",
+          "暂无",
+          "像素勇者之旅",
+          "2026-12-21"
         ]
       ]
     }
@@ -103603,6 +103615,12 @@
           "暂无",
           "夜色微醺",
           "2026-05-14"
+        ],
+        [
+          "70050000086805",
+          "暂无",
+          "像素勇者之旅",
+          "2026-12-21"
         ]
       ]
     }
@@ -111779,6 +111797,12 @@
           "暂无",
           "PRAGMATA: ROCKMAN包",
           "2026-09-17"
+        ],
+        [
+          "70050000085524",
+          "暂无",
+          "PRAGMATA: CUPNOODLES PACK",
+          "2026-12-22"
         ]
       ]
     }
@@ -117487,7 +117511,35 @@
     "0100CBB027BA4000",
     " Avatar Legends: The Fighting Game",
     "2026-07-23",
-    "English"
+    "English",
+    {
+      "dlcs": [
+        [
+          "70050000085737",
+          "暂无",
+          "Avatar Legends: The Fighting Game - Baby Support Pack",
+          "2026-12-22"
+        ],
+        [
+          "70050000085749",
+          "暂无",
+          "Avatar Legends: The Fighting Game - Winter Support Pack",
+          "2026-12-22"
+        ],
+        [
+          "70050000085761",
+          "暂无",
+          "Avatar Legends: The Fighting Game - Tagah Character Pack",
+          "2026-12-22"
+        ],
+        [
+          "70050000085773",
+          "暂无",
+          "Avatar Legends: The Fighting Game - Avatar Aang Movie Stage",
+          "2026-12-22"
+        ]
+      ]
+    }
   ],
   "70010000124405": [
     "01005460280CA000",
@@ -125613,7 +125665,35 @@
     "0400F2B0280A2000",
     " Avatar Legends: The Fighting Game",
     "2026-10-30",
-    "English, French, German, Italian, Portuguese, Spanish"
+    "English, French, German, Italian, Portuguese, Spanish",
+    {
+      "dlcs": [
+        [
+          "70050000085743",
+          "暂无",
+          "Avatar Legends: The Fighting Game - Baby Support Pack",
+          "2026-12-22"
+        ],
+        [
+          "70050000085755",
+          "暂无",
+          "Avatar Legends: The Fighting Game - Winter Support Pack",
+          "2026-12-22"
+        ],
+        [
+          "70050000085767",
+          "暂无",
+          "Avatar Legends: The Fighting Game - Tagah Character Pack",
+          "2026-12-22"
+        ],
+        [
+          "70050000085779",
+          "暂无",
+          "Avatar Legends: The Fighting Game - Avatar Aang Movie Stage",
+          "2026-12-22"
+        ]
+      ]
+    }
   ],
   "70010000127321": [
     "0100C000288E6000",
@@ -130367,11 +130447,23 @@
     "2026-12-21",
     "English, French, German, Italian, Spanish"
   ],
+  "70010000127886": [
+    "04000A1028A08000",
+    "The Alighieri Circle: Dante's Bloodline",
+    "2026-12-22",
+    "English, French, German, Italian, Japanese, Portuguese, Russian, Spanish"
+  ],
   "70010000141131": [
     "0400F4302ACD2000",
     "SOMBRAS: negative frames",
     "2026-12-22",
     "English, French, Spanish"
+  ],
+  "70010000144549": [
+    "01007AE01E1DC000",
+    "Franchise Tycoon",
+    "2026-12-22",
+    "Dutch, English, French, German, Italian, Japanese, Korean, Spanish"
   ],
   "70010000146999": [
     "0100FDA02B5C0000",
@@ -131015,6 +131107,12 @@
     "0400B960276E2000",
     "Yu-Gi-Oh! TAG FORCE GX",
     "2027-02-16",
+    "English, French, German, Japanese, Portuguese, Simplified Chinese, Spanish, Traditional Chinese"
+  ],
+  "70010000111706": [
+    "01001F0026114000",
+    "浮島防線 (Islets Defense)",
+    "2027-02-18",
     "English, French, German, Japanese, Portuguese, Simplified Chinese, Spanish, Traditional Chinese"
   ],
   "70010000133231": [
