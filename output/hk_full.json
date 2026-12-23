@@ -21635,7 +21635,7 @@
     "01007D20146EA000",
     "小不點傳說 2+",
     "2021-05-28",
-    "Traditional Chinese, Simplified Chinese, Japanese, English"
+    "Japanese, English, Simplified Chinese, Traditional Chinese"
   ],
   "70010000035554": [
     "01002E90135F6000",
@@ -79637,6 +79637,12 @@
           "暂无",
           "快餐",
           "2026-10-03"
+        ],
+        [
+          "70050000086592",
+          "暂无",
+          "水果和蔬菜",
+          "2026-12-23"
         ]
       ]
     }
@@ -130794,6 +130800,12 @@
     "破碎怪談：切勿直視",
     "2027-01-11",
     "English, French, German, Italian, Japanese, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
+  ],
+  "70010000146601": [
+    "0100AE602BA44000",
+    "後室95",
+    "2027-01-12",
+    "English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
   ],
   "70010000099562": [
     "0100A9C023F3A000",
