@@ -163,7 +163,7 @@
   ],
   "70010000012586": [
     "01000E100A470000",
-    "東方計劃 不可思議的幻想鄉 TOD -RELOADED-\nAsia All-in-One Edition",
+    "東方計劃 不可思議的幻想鄉 TOD -RELOADED- Asia All-in-One Edition",
     "2018-06-28",
     "Japanese, Simplified Chinese, Traditional Chinese"
   ],
@@ -44271,7 +44271,7 @@
     "0400FF902081C000",
     "Apex 英雄",
     "2025-08-06",
-    "French, Korean, German, Russian, Traditional Chinese, Italian, Spanish, Portuguese, Simplified Chinese, English, Japanese"
+    "English, German, Italian, Simplified Chinese, Portuguese, Russian, French, Korean, Traditional Chinese, Japanese, Spanish"
   ],
   "70010000048150": [
     "010074F014628000",
@@ -46720,6 +46720,12 @@
     "小小夢魘 強化版 - Complete Edition",
     "2025-10-10",
     "English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
+  ],
+  "70010000098301": [
+    "0400BFD0236DE000",
+    "小小夢魘3 試玩＆好友通行證 (Little Nightmares III - Free Trial & Friend's Pass)",
+    "2025-10-10",
+    "Japanese, English, Spanish, Portuguese, French, German, Italian, Russian, Korean, zh-Hans, zh-Hant, Thai, Polish"
   ],
   "70010000098640": [
     "04004CD022304000",
@@ -53819,6 +53825,12 @@
     "2026-04-01",
     "Dutch, English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
   ],
+  "70010000115433": [
+    "0400912023308000",
+    "模擬山羊3 (Goat Simulator 3)",
+    "2026-04-01",
+    "Japanese, English, Portuguese, Spanish, French, German, Italian, Russian, Korean, zh-Hans, zh-Hant, Polish"
+  ],
   "70010000093953": [
     "01009D6022724000",
     "ROGOLF",
@@ -54387,7 +54399,7 @@
     "0400172024E7A000",
     "《鬥陣特攻®》",
     "2026-04-15",
-    "Portuguese, Korean, Russian, Japanese, Spanish, English, German, French, Italian"
+    "Korean, French, Traditional Chinese, German, Spanish, Russian, Simplified Chinese, Italian, English, Portuguese, Japanese"
   ],
   "70010000099948": [
     "01009AC024096000",
@@ -56553,7 +56565,7 @@
     "0400984020BE8000",
     "eFootball™ Kick-Off!",
     "2026-06-03",
-    "English, French, German, Italian, Japanese, Korean, Portuguese, Simplified Chinese, Spanish, Traditional Chinese"
+    "Japanese, French, Korean, Simplified Chinese, English, Spanish, Italian, Portuguese, Traditional Chinese, German"
   ],
   "70010000100177": [
     "0100C84024150000",
@@ -59745,7 +59757,7 @@
     "0400CF702589C000",
     "Warframe",
     "2026-08-12",
-    "English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
+    "Korean, Spanish, English, Japanese, Simplified Chinese, German, Portuguese, Italian, Traditional Chinese, Russian, French"
   ],
   "70010000098939": [
     "0100CD6023C84000",
@@ -61079,6 +61091,12 @@
     "2026-09-09",
     "French, Japanese, English, German, Russian, Simplified Chinese, Traditional Chinese, Spanish, Korean, Portuguese, Italian"
   ],
+  "70010000127780": [
+    "0400A1B0289D4000",
+    "東方紅魔鄉：新典　～ the Embodiment of Scarlet Devil.",
+    "2026-09-09",
+    "French, Portuguese, Italian, Russian, Simplified Chinese, Traditional Chinese, Spanish, Korean, English, Japanese, German"
+  ],
   "70010000131254": [
     "010096702904E000",
     "東方紅魔鄉：新典 Soundtrack Player",
@@ -61192,12 +61210,6 @@
     "Touhou: Lost Branch of Legend",
     "2026-09-10",
     "English, French, German, Japanese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
-  ],
-  "70010000127780": [
-    "0400A1B0289D4000",
-    "東方紅魔鄉：新典　～ the Embodiment of Scarlet Devil.",
-    "2026-09-10",
-    "French, Korean, German, Simplified Chinese, Japanese, Spanish, Traditional Chinese, Portuguese, English, Russian, Italian"
   ],
   "70010000128502": [
     "0100271028986000",
@@ -62355,7 +62367,7 @@
     "0400CE0025D42000",
     "EA SPORTS FC™ 27",
     "2026-09-25",
-    "Dutch, English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
+    "German, Portuguese, Simplified Chinese, Russian, French, Dutch, Spanish, Italian, Korean, Japanese, Traditional Chinese, English"
   ],
   "70010000067524": [
     "0100A7C01B792000",
@@ -62589,7 +62601,7 @@
     "010031C027BD6000",
     "Sorcerer's Servant SweetWitch",
     "2026-10-01",
-    "English, Japanese"
+    "English, Japanese, Traditional Chinese, Spanish, Portuguese, French, Italian, German, Simplified Chinese"
   ],
   "70010000136408": [
     "010042602A038000",
@@ -63310,6 +63322,12 @@
     "Puzzle X: Elegant Girls",
     "2026-10-15",
     "English, Japanese, Russian"
+  ],
+  "70010000136132": [
+    "0400D5302788C000",
+    "《雙人成行》── 好友通行證 (It Takes Two - Friend's Pass)",
+    "2026-10-15",
+    "Japanese, English, Portuguese, Spanish, French, German, Italian, Russian, Korean, zh-Hans, zh-Hant, Polish"
   ],
   "70010000136168": [
     "0100248029FA8000",
@@ -64193,6 +64211,12 @@
     "2026-10-30",
     "English, French, German, Italian, Japanese, Korean, Portuguese, Simplified Chinese, Spanish, Traditional Chinese"
   ],
+  "70010000138752": [
+    "040021D02A744000",
+    "Beyond the Dark: Nightwatch Friend's Pass",
+    "2026-10-30",
+    "Japanese, English, Spanish, French, German, Italian"
+  ],
   "70010000132472": [
     "010024A0295D8000",
     "Zombuffoonery",
@@ -64269,7 +64293,7 @@
     "04004A3026D72000",
     "Godzilla: Destroy All Monsters Melee Remastered",
     "2026-11-05",
-    "English, French, German, Italian, Japanese, Spanish"
+    "English, French, German, Italian, Japanese, Spanish, Traditional Chinese, Simplified Chinese"
   ],
   "70010000119220": [
     "040043D0240DC000",
@@ -65019,13 +65043,13 @@
     "040062B028E76000",
     "Spirit Crossing - 靈渡之境",
     "2026-11-17",
-    "English, French, German, Italian, Japanese, Korean, Portuguese, Simplified Chinese, Spanish, Traditional Chinese"
+    "Japanese, Italian, Portuguese, Spanish, English, Simplified Chinese, German, Traditional Chinese, Korean, French"
   ],
   "70010000140060": [
     "0100387029AD4000",
     "Spirit Crossing - 靈渡之境",
     "2026-11-17",
-    "English, French, German, Italian, Japanese, Korean, Portuguese, Simplified Chinese, Spanish, Traditional Chinese"
+    "Portuguese, Traditional Chinese, German, Spanish, Japanese, Korean, English, French, Italian, Simplified Chinese"
   ],
   "70010000028013": [
     "01009A70110F8000",
@@ -65889,7 +65913,7 @@
     "04003B8026092000",
     "《雷射超人：傳奇重述》 - Rayman Legends Retold",
     "2026-12-03",
-    "Simplified Chinese, English, Dutch, German, Italian, Portuguese, French, Traditional Chinese, Russian, Japanese, Spanish"
+    "Japanese, Russian, English, Traditional Chinese, Italian, Simplified Chinese, Portuguese, Spanish, German, French, Dutch"
   ],
   "70010000118761": [
     "040053B027374000",
@@ -67625,6 +67649,12 @@
     "2026-12-24",
     "English, French, German, Italian, Japanese, Korean, Simplified Chinese, Spanish, Traditional Chinese"
   ],
+  "70010000147610": [
+    "01006440047CA000",
+    "節奏醫生 (Rhythm Doctor)",
+    "2026-12-25",
+    "Japanese, English, Spanish, Portuguese, French, German, Korean, zh-Hans, zh-Hant, Polish"
+  ],
   "70010000141051": [
     "0100EE402ACB2000",
     "WTF冬季運動會：動漫滑雪女孩大暴走 (WTF Winter Games: Anime Ski Girls Gone Wild)",
@@ -68043,7 +68073,7 @@
     "0400B960276E2000",
     "Yu-Gi-Oh! TAG FORCE GX",
     "2027-02-16",
-    "English, French, German, Japanese, Portuguese, Simplified Chinese, Spanish, Traditional Chinese"
+    "Spanish, German, Japanese, Simplified Chinese, Traditional Chinese, French, Portuguese, English"
   ],
   "70010000111706": [
     "01001F0026114000",
