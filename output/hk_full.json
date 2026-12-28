@@ -22081,7 +22081,7 @@
     "010011B00E6B2000",
     "遊戲中心物語(Pocket Arcade Story)",
     "2021-06-17",
-    "Japanese, English, Korean, Simplified Chinese, Traditional Chinese"
+    "Japanese, Korean, Simplified Chinese, English, Traditional Chinese"
   ],
   "70010000043000": [
     "01004A200E722000",
@@ -132083,7 +132083,47 @@
     "010005E027F22000",
     "搖曳露營△ 大家一起嗨翻天！露營大作戰！",
     "2026-12-24",
-    "English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese"
+    "English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Spanish, Traditional Chinese",
+    {
+      "dlcs": [
+        [
+          "70050000086872",
+          "010005E027F23001",
+          "服裝擴充包 Vol. 1",
+          "2026-12-28"
+        ],
+        [
+          "70050000086875",
+          "010005E027F23002",
+          "服裝擴充包 Vol. 2",
+          "2026-12-28"
+        ],
+        [
+          "70050000086878",
+          "010005E027F23003",
+          "服裝擴充包 Vol. 3",
+          "2026-12-28"
+        ],
+        [
+          "70050000086881",
+          "010005E027F23004",
+          "服裝擴充包 Vol. 4",
+          "2026-12-28"
+        ],
+        [
+          "70050000086884",
+          "010005E027F23005",
+          "服裝擴充包 Vol. 5",
+          "2026-12-28"
+        ],
+        [
+          "70050000086887",
+          "010005E027F23006",
+          "故事擴充包 Vol. 1",
+          "2026-12-28"
+        ]
+      ]
+    }
   ],
   "70010000125288": [
     "0100BA402831E000",
@@ -132810,6 +132850,12 @@
     "Soulburst Survivors: Slayer of the Demons",
     "2027-01-15",
     "English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Spanish"
+  ],
+  "70010000092537": [
+    "0100C840220CE000",
+    "崛起力量：沃尼米爾( Arisen Force: Vonimir )",
+    "2027-01-18",
+    "Japanese, English, Korean, zh-Hans, zh-Hant"
   ],
   "70010000069771": [
     "010057C01C24C000",
